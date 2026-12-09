@@ -1,5 +1,5 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$class_object_handler_1_1_processor.html" title="Restore the state of an Object after deserialization." alt="" coords="5,5,192,31"/>
-<area shape="rect" id="Node000001" href="$class_object_handler_1_1_default_processor.html" title="Default behavior for post serialization processing of an Object." alt="" coords="240,5,475,31"/>
-<area shape="poly" id="edge7_Node000000_Node000001" title=" " alt="" coords="206,15,240,15,240,21,206,21"/>
+<area shape="rect" id="Node000000" href="$class_object_handler_1_1_processor.html" title="Restore the state of an Object after deserialization." alt="" coords="5,5,191,33"/>
+<area shape="rect" id="Node000001" href="$class_object_handler_1_1_default_processor.html" title="Default behavior for post serialization processing of an Object." alt="" coords="239,5,472,33"/>
+<area shape="poly" id="edge7_Node000000_Node000001" title=" " alt="" coords="206,17,241,19,236,19,207,22"/>
 </map>

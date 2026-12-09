@@ -1,9 +1,0 @@
-<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,77,152,102"/>
-<area shape="rect" id="Node000001" href="$classgensrc_1_1configuration_1_1environment_1_1_environment.html" title=" " alt="" coords="200,5,445,45"/>
-<area shape="poly" id="edge108_Node000000_Node000001" title=" " alt="" coords="141,70,199,55,244,43,246,48,201,60,142,76"/>
-<area shape="rect" id="Node000002" href="$classgensrc_1_1serialization_1_1factory_1_1_factory.html" title=" " alt="" coords="222,69,423,109"/>
-<area shape="poly" id="edge109_Node000000_Node000002" title=" " alt="" coords="166,87,222,87,222,92,166,92"/>
-<area shape="rect" id="Node000003" href="$classgensrc_1_1utilities_1_1log_1_1_log.html" title=" " alt="" coords="238,134,407,159"/>
-<area shape="poly" id="edge110_Node000000_Node000003" title=" " alt="" coords="139,103,201,119,258,131,256,137,199,124,138,108"/>
-</map>

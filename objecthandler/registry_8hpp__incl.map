@@ -1,27 +1,27 @@
 <map id="registry.hpp" name="registry.hpp">
-<area shape="rect" id="Node000001" title="Class Registry &#45; A registry of enumerated types and classes." alt="" coords="499,5,598,31"/>
-<area shape="rect" id="Node000002" href="$ohdefines_8hpp.html" title="Preprocessor directives for ObjectHandler compilation." alt="" coords="162,152,295,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="500,29,418,47,373,62,330,81,286,111,250,144,247,140,282,107,327,76,371,57,416,42,499,24"/>
-<area shape="rect" id="Node000006" href="$exception_8hpp.html" title="Class Exception &#45; A simple Exception class for ObjectHandler." alt="" coords="341,79,476,104"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="527,33,445,75,442,70,525,28"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="530,152,589,177"/>
-<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="548,31,543,64,543,104,552,138,547,140,538,104,538,64,543,30"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="552,79,615,104"/>
-<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="557,30,574,65,569,67,552,32"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="639,79,690,104"/>
-<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="569,28,635,69,633,74,566,33"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="715,79,873,104"/>
-<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="589,28,742,72,741,77,587,33"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,225,135,251"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="204,180,109,222,107,217,202,175"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="159,225,298,251"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="231,178,231,212,226,212,226,178"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="323,225,388,251"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="250,175,324,216,321,221,248,180"/>
-<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="381,107,272,149,270,144,379,102"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="320,152,407,177"/>
-<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="403,106,380,142,376,139,399,103"/>
-<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="434,102,523,144,521,148,432,106"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="431,152,506,177"/>
-<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="421,103,452,140,448,143,417,106"/>
+<area shape="rect" id="Node000001" title="Class Registry &#45; A registry of enumerated types and classes." alt="" coords="494,5,592,33"/>
+<area shape="rect" id="Node000002" href="$ohdefines_8hpp.html" title="Preprocessor directives for ObjectHandler compilation." alt="" coords="161,157,293,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="491,29,414,49,370,64,328,83,285,114,250,147,247,143,281,110,326,79,368,59,412,44,496,27"/>
+<area shape="rect" id="Node000006" href="$exception_8hpp.html" title="Class Exception &#45; A simple Exception class for ObjectHandler." alt="" coords="339,81,472,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="521,32,444,76,442,71,516,35"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="526,157,584,184"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="541,31,537,68,537,108,546,143,541,141,532,109,532,67,538,35"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="546,81,609,109"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="550,31,567,68,562,66,548,36"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="632,81,683,109"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="564,31,627,73,622,72,563,36"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="707,81,864,109"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="586,31,730,76,725,76,586,36"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,232,134,260"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="201,185,112,228,110,223,196,185"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="158,232,296,260"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="229,183,229,218,225,215,225,187"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="320,232,384,260"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="250,182,320,224,315,225,249,187"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="371,110,274,153,272,148,376,108"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="318,157,403,184"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="400,108,378,145,374,141,395,111"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="433,107,517,149,512,150,432,112"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="427,157,501,184"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="417,107,447,145,442,144,415,112"/>
 </map>

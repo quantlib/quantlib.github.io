@@ -1,9 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$class_object_handler_1_1_observable.html" title="Object that notifies its changes to a set of observers." alt="" coords="5,5,203,31"/>
-<area shape="rect" id="Node000001" href="$class_object_handler_1_1_object_wrapper.html" title="Container to ensure that Object references are updated." alt="" coords="251,31,471,56"/>
-<area shape="poly" id="edge4_Node000000_Node000001" title=" " alt="" coords="217,26,251,30,250,35,216,32"/>
-<area shape="rect" id="Node000002" href="$class_object_handler_1_1_object_wrapper_x_l.html" title="Customization of the ObjectWrapper class for the Excel platform." alt="" coords="519,31,755,56"/>
-<area shape="poly" id="edge5_Node000001_Node000002" title=" " alt="" coords="484,41,518,41,518,46,484,46"/>
-<area shape="rect" id="Node000003" href="$class_object_handler_1_1_observer.html" title="Object that gets notified when a given observable changes." alt="" coords="13,55,195,80"/>
-<area shape="poly" id="edge6_Node000003_Node000001" title=" " alt="" coords="209,55,250,51,251,56,209,60"/>
+<area shape="rect" id="Node000000" href="$class_object_handler_1_1_observable.html" title="Object that notifies its changes to a set of observers." alt="" coords="5,5,202,33"/>
+<area shape="rect" id="Node000001" href="$class_object_handler_1_1_object_wrapper.html" title="Container to ensure that Object references are updated." alt="" coords="250,32,469,60"/>
+<area shape="poly" id="edge4_Node000000_Node000001" title=" " alt="" coords="217,28,252,34,247,35,217,34"/>
+<area shape="rect" id="Node000002" href="$class_object_handler_1_1_object_wrapper_x_l.html" title="Customization of the ObjectWrapper class for the Excel platform." alt="" coords="517,32,752,60"/>
+<area shape="poly" id="edge5_Node000001_Node000002" title=" " alt="" coords="485,43,519,46,514,46,485,48"/>
+<area shape="rect" id="Node000003" href="$class_object_handler_1_1_observer.html" title="Object that gets notified when a given observable changes." alt="" coords="13,57,194,85"/>
+<area shape="poly" id="edge6_Node000003_Node000001" title=" " alt="" coords="210,58,252,56,247,57,210,63"/>
 </map>

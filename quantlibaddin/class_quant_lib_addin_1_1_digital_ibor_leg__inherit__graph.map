@@ -1,7 +1,7 @@
 <map id="QuantLibAddin::DigitalIborLeg" name="QuantLibAddin::DigitalIborLeg">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,221,192"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_leg.html" title=" " alt="" coords="39,93,187,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,132,116,167,111,167,111,132"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="8,5,219,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="116,59,116,93,111,93,111,59"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,174,221,201"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_leg.html" title=" " alt="" coords="39,98,187,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,140,115,174,111,172,111,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="8,5,218,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="114,63,116,98,110,97,112,68"/>
 </map>

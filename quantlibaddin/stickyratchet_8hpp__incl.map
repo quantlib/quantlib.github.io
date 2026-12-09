@@ -1,12 +1,12 @@
 <map id="stickyratchet.hpp" name="stickyratchet.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="89,5,223,31"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,152,157,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,33,61,51,44,64,30,80,26,96,31,112,42,127,56,141,52,145,38,131,26,114,21,96,26,77,40,60,58,46,98,28"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="40,79,272,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,31,159,65,153,65,153,31"/>
-<area shape="rect" id="Node000004" href="$payoffs_8hpp.html" title=" " alt="" coords="296,79,419,104"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="189,28,313,71,311,77,187,33"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="314,107,140,151,139,146,312,101"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="259,152,455,177"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="360,104,360,138,355,138,355,104"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="89,5,222,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,157,157,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,36,59,54,43,67,30,82,26,98,30,114,40,130,54,146,49,147,36,133,25,116,20,98,25,80,39,63,56,49,97,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="40,81,271,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="157,31,158,66,153,64,154,36"/>
+<area shape="rect" id="Node000004" href="$payoffs_8hpp.html" title=" " alt="" coords="295,81,416,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="192,31,308,74,303,76,191,36"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="307,112,145,155,144,150,306,107"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="258,157,453,184"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="358,107,358,143,354,139,354,111"/>
 </map>

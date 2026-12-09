@@ -1,13 +1,13 @@
 <map id="QuantLibAddin::SABRInterpolation" name="QuantLibAddin::SABRInterpolation">
-<area shape="rect" id="Node000001" title=" " alt="" coords="207,272,451,297"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_interpolation.html" title=" " alt="" coords="109,177,317,202"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,208,317,270,313,274,236,212"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_extrapolator.html" title=" " alt="" coords="8,95,213,120"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="138,126,200,175,197,179,134,130"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,5,216,45"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="113,59,113,94,108,94,108,59"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="237,95,397,120"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="293,130,230,179,227,175,290,126"/>
-<area shape="rect" id="Node000006" href="$class_quant_lib_1_1_handle.html" title=" " alt="" coords="342,169,549,209"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="413,220,346,274,342,270,410,216"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="263,294,506,322"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_interpolation.html" title=" " alt="" coords="109,185,316,212"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="247,218,366,293,361,294,246,223"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_extrapolator.html" title=" " alt="" coords="8,99,212,127"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="138,134,199,183,194,185,137,139"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,5,215,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="111,63,113,99,107,98,109,68"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="236,99,395,127"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="290,135,231,186,227,182,286,138"/>
+<area shape="rect" id="Node000006" href="$class_quant_lib_1_1_handle.html" title=" " alt="" coords="340,176,546,221"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="427,233,393,296,390,292,422,236"/>
 </map>

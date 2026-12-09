@@ -1,12 +1,12 @@
 <map id="functioncall.hpp" name="functioncall.hpp">
-<area shape="rect" id="Node000001" title="Class FunctionCall &#45; Handle state related to the function in progress." alt="" coords="120,5,247,31"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="41,152,211,177"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,26,91,32,62,43,35,59,14,80,9,90,9,99,21,117,45,133,74,145,72,150,42,137,17,121,4,101,4,89,9,77,32,54,59,38,89,27,119,21"/>
-<area shape="rect" id="Node000003" href="$ohxldefines_8hpp_source.html" title=" " alt="" coords="23,79,181,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,33,127,72,124,68,169,29"/>
-<area shape="rect" id="Node000004" href="$xloper_8hpp.html" title="Class Xloper &#45; Perform RAII for Excel&#39;s XLOPER datatype." alt="" coords="205,79,327,104"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="198,29,244,67,240,72,195,33"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="352,79,511,104"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="224,28,379,72,377,77,222,33"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="245,106,162,148,160,143,242,102"/>
+<area shape="rect" id="Node000001" title="Class FunctionCall &#45; Handle state related to the function in progress." alt="" coords="121,5,246,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="40,157,210,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,27,91,34,62,45,35,61,14,83,9,92,9,102,20,119,42,135,71,150,66,152,39,140,16,123,3,103,4,91,9,79,32,56,59,40,90,29,122,23"/>
+<area shape="rect" id="Node000003" href="$ohxldefines_8hpp_source.html" title=" " alt="" coords="24,81,180,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,35,129,73,126,69,171,32"/>
+<area shape="rect" id="Node000004" href="$xloper_8hpp.html" title="Class Xloper &#45; Perform RAII for Excel&#39;s XLOPER datatype." alt="" coords="204,81,325,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="199,31,242,70,237,71,197,36"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="350,81,507,109"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="227,31,373,75,368,77,227,36"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="242,109,164,152,162,147,237,110"/>
 </map>

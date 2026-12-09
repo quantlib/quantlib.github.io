@@ -1,21 +1,21 @@
 <map id="iless.hpp" name="iless.hpp">
-<area shape="rect" id="Node000001" title="is_less comparison functors and less predicates" alt="" coords="104,5,184,31"/>
-<area shape="rect" id="Node000002" href="$callingrange_8hpp.html" title="Class CallingRange &#45; Processing for the host cell of an Object." alt="" coords="5,79,136,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,42,84,80,81,77,120,38"/>
-<area shape="rect" id="Node000003" href="$repository_8hpp.html" title="Class Repository &#45; Maintain a store of Objects." alt="" coords="160,79,275,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,38,207,77,204,80,164,42"/>
-<area shape="rect" id="Node000004" href="$getobjectvector_8hpp.html" title="Helper functions to facilitate retrieval of Object lists." alt="" coords="22,152,173,177"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="187,113,118,154,116,149,185,109"/>
-<area shape="rect" id="Node000008" href="$objecthandler_8hpp_source.html" title=" " alt="" coords="148,225,287,251"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="220,118,220,225,215,225,215,118"/>
-<area shape="rect" id="Node000009" href="$repositoryxl_8hpp.html" title="Class RepositoryXL &#45; Excel&#45;specific enhancements to the Repository class." alt="" coords="257,152,385,177"/>
-<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="247,110,306,150,303,154,244,114"/>
-<area shape="rect" id="Node000005" href="$all_8hpp.html" title="#includes for all Excel conversion functions" alt="" coords="57,225,124,251"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="98,191,94,225,89,225,92,191"/>
-<area shape="rect" id="Node000006" href="$objecthandlerxl_8hpp.html" title="#includes for all functionality in ObjectHandler" alt="" coords="142,299,293,324"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="124,255,198,296,195,301,122,260"/>
-<area shape="rect" id="Node000007" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="178,372,257,397"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="220,338,220,372,215,372,215,338"/>
-<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="220,264,220,299,215,299,215,264"/>
-<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="322,191,315,222,301,252,273,281,242,301,239,296,269,277,296,249,310,220,317,190"/>
+<area shape="rect" id="Node000001" title="is_less comparison functors and less predicates" alt="" coords="102,5,182,33"/>
+<area shape="rect" id="Node000002" href="$callingrange_8hpp.html" title="Class CallingRange &#45; Processing for the host cell of an Object." alt="" coords="5,81,135,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,47,85,82,81,79,120,42"/>
+<area shape="rect" id="Node000003" href="$repository_8hpp.html" title="Class Repository &#45; Maintain a store of Objects." alt="" coords="159,81,272,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,42,205,80,200,81,166,47"/>
+<area shape="rect" id="Node000004" href="$getobjectvector_8hpp.html" title="Helper functions to facilitate retrieval of Object lists." alt="" coords="22,157,172,184"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="180,119,120,158,116,154,183,115"/>
+<area shape="rect" id="Node000008" href="$objecthandler_8hpp_source.html" title=" " alt="" coords="147,232,284,260"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="217,122,218,232,213,231,214,126"/>
+<area shape="rect" id="Node000009" href="$repositoryxl_8hpp.html" title="Class RepositoryXL &#45; Excel&#45;specific enhancements to the Repository class." alt="" coords="256,157,383,184"/>
+<area shape="poly" id="edge9_Node000003_Node000009" title=" " alt="" coords="246,115,304,156,298,157,246,120"/>
+<area shape="rect" id="Node000005" href="$all_8hpp.html" title="includes for all Excel conversion functions" alt="" coords="57,232,123,260"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="95,198,94,232,89,231,93,203"/>
+<area shape="rect" id="Node000006" href="$objecthandlerxl_8hpp.html" title="includes for all functionality in ObjectHandler" alt="" coords="140,308,290,336"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="126,265,196,307,191,309,125,271"/>
+<area shape="rect" id="Node000007" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="177,384,254,411"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="217,350,218,385,213,382,213,353"/>
+<area shape="poly" id="edge8_Node000008_Node000006" title=" " alt="" coords="217,274,218,309,213,306,214,278"/>
+<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="319,198,313,231,299,261,272,290,242,310,240,305,269,286,294,259,308,229,315,202"/>
 </map>

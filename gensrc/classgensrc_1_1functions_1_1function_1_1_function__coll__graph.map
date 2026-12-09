@@ -1,5 +1,7 @@
 <map id="gensrc.functions.function.Function" name="gensrc.functions.function.Function">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,196,119"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="12,5,189,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,44,103,79,98,79,98,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="26,174,216,218"/>
+<area shape="rect" id="Node000002" href="$classgensrc_1_1serialization_1_1serializable_1_1_serializable.html" title=" " alt="" coords="5,81,237,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,139,123,175,119,172,119,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="90,5,152,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,46,124,81,118,80,120,51"/>
 </map>

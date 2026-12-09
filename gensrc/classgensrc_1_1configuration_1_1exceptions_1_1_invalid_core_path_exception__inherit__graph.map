@@ -1,7 +1,9 @@
 <map id="gensrc.configuration.exceptions.InvalidCorePathException" name="gensrc.configuration.exceptions.InvalidCorePathException">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,239,207"/>
-<area shape="rect" id="Node000002" href="$classgensrc_1_1configuration_1_1exceptions_1_1_configuration_exception.html" title=" " alt="" coords="5,79,239,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,133,125,166,119,166,119,133"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="19,5,225,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="125,44,125,79,119,79,119,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,266,238,311"/>
+<area shape="rect" id="Node000002" href="$classgensrc_1_1configuration_1_1exceptions_1_1_configuration_exception.html" title=" " alt="" coords="5,174,238,218"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,232,124,267,119,265,120,236"/>
+<area shape="rect" id="Node000003" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="12,81,231,126"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="123,139,124,174,119,173,120,144"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="79,5,164,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="122,46,124,81,119,80,121,51"/>
 </map>

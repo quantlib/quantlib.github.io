@@ -1,5 +1,5 @@
 <map id="QuantLibAddin::PiecewiseHazardRateCurve" name="QuantLibAddin::PiecewiseHazardRateCurve">
-<area shape="rect" id="Node000001" title=" " alt="" coords="25,79,216,119"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,236,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,44,123,79,118,79,118,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="26,81,215,126"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,236,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,47,123,81,118,79,119,51"/>
 </map>

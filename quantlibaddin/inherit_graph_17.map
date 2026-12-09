@@ -1,7 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,42,188,67"/>
-<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_conjugate_gradient.html" title=" " alt="" coords="258,5,449,45"/>
-<area shape="poly" id="edge45_Node000000_Node000001" title=" " alt="" coords="201,40,257,34,258,39,202,45"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_steepest_descent.html" title=" " alt="" coords="236,70,471,95"/>
-<area shape="poly" id="edge46_Node000000_Node000002" title=" " alt="" coords="202,63,237,67,236,73,201,69"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,44,187,72"/>
+<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_conjugate_gradient.html" title=" " alt="" coords="257,5,447,50"/>
+<area shape="poly" id="edge45_Node000000_Node000001" title=" " alt="" coords="202,43,259,39,254,40,203,48"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_steepest_descent.html" title=" " alt="" coords="235,74,469,102"/>
+<area shape="poly" id="edge46_Node000000_Node000002" title=" " alt="" coords="203,68,237,74,232,74,202,73"/>
 </map>

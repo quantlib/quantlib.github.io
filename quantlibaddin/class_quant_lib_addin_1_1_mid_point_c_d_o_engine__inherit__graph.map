@@ -1,7 +1,7 @@
 <map id="QuantLibAddin::MidPointCDOEngine" name="QuantLibAddin::MidPointCDOEngine">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,260,192"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_pricing_engine.html" title=" " alt="" coords="26,93,239,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,132,135,167,130,167,130,132"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="27,5,238,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="135,59,135,93,130,93,130,59"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,174,260,201"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_pricing_engine.html" title=" " alt="" coords="26,98,239,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,140,135,174,130,172,131,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="28,5,237,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="134,63,135,98,130,97,131,68"/>
 </map>

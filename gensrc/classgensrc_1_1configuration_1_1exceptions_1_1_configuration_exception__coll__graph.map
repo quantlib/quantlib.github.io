@@ -1,5 +1,7 @@
 <map id="gensrc.configuration.exceptions.ConfigurationException" name="gensrc.configuration.exceptions.ConfigurationException">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,239,119"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="19,5,225,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,44,125,79,119,79,119,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,174,238,218"/>
+<area shape="rect" id="Node000002" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="12,81,231,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,139,124,175,119,172,120,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="79,5,164,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="123,46,124,81,119,80,120,51"/>
 </map>

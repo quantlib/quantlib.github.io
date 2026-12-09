@@ -1,7 +1,7 @@
 <map id="QuantLibAddin::Vasicek" name="QuantLibAddin::Vasicek">
-<area shape="rect" id="Node000001" title=" " alt="" coords="13,167,188,192"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_one_factor_affine_model.html" title=" " alt="" coords="5,79,196,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,132,103,166,98,166,98,132"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="51,5,151,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,44,103,79,98,79,98,44"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="13,174,187,201"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_one_factor_affine_model.html" title=" " alt="" coords="5,81,195,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,140,102,174,98,172,98,143"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="50,5,150,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,46,103,81,97,80,99,51"/>
 </map>

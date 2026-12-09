@@ -1,9 +1,9 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,77,204,102"/>
-<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_constant_optionlet_volatility.html" title=" " alt="" coords="254,5,497,45"/>
-<area shape="poly" id="edge88_Node000000_Node000001" title=" " alt="" coords="172,71,289,43,291,48,173,76"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_spreaded_optionlet_volatility.html" title=" " alt="" coords="252,69,499,109"/>
-<area shape="poly" id="edge89_Node000000_Node000002" title=" " alt="" coords="218,87,252,87,252,92,218,92"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_stripped_optionlet_adapter.html" title=" " alt="" coords="256,133,495,173"/>
-<area shape="poly" id="edge90_Node000000_Node000003" title=" " alt="" coords="173,103,291,131,289,136,172,108"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,83,204,111"/>
+<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_constant_optionlet_volatility.html" title=" " alt="" coords="253,5,496,50"/>
+<area shape="poly" id="edge87_Node000000_Node000001" title=" " alt="" coords="175,76,287,49,282,52,177,81"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_spreaded_optionlet_volatility.html" title=" " alt="" coords="252,75,497,119"/>
+<area shape="poly" id="edge88_Node000000_Node000002" title=" " alt="" coords="219,94,254,96,249,98,220,100"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_stripped_optionlet_adapter.html" title=" " alt="" coords="255,144,494,189"/>
+<area shape="poly" id="edge89_Node000000_Node000003" title=" " alt="" coords="176,113,287,142,282,144,176,118"/>
 </map>

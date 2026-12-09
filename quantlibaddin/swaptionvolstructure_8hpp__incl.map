@@ -1,18 +1,18 @@
 <map id="swaptionvolstructure.hpp" name="swaptionvolstructure.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="189,5,376,31"/>
-<area shape="rect" id="Node000002" href="$termstructures_8hpp.html" title=" " alt="" coords="5,79,176,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="253,33,136,76,134,71,251,28"/>
-<area shape="rect" id="Node000005" href="$smilesection_8hpp.html" title=" " alt="" coords="204,79,361,104"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="285,31,285,65,280,65,280,31"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="385,79,639,104"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="320,28,462,72,461,77,319,33"/>
-<area shape="rect" id="Node000003" href="$extrapolator_8hpp.html" title=" " alt="" coords="6,159,159,185"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="92,104,88,146,83,145,87,104"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="64,240,216,265"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="93,183,126,227,121,230,89,186"/>
-<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="272,106,225,154,160,230,156,227,221,150,268,102"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="235,159,338,185"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="286,104,288,145,283,146,281,104"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="362,152,558,192"/>
-<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="310,102,406,144,404,149,307,106"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="190,5,376,33"/>
+<area shape="rect" id="Node000002" href="$termstructures_8hpp.html" title=" " alt="" coords="5,81,175,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="247,36,140,78,137,73,250,31"/>
+<area shape="rect" id="Node000005" href="$smilesection_8hpp.html" title=" " alt="" coords="205,81,362,109"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="285,31,286,66,281,64,282,36"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="385,81,638,109"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="324,31,459,75,454,77,324,36"/>
+<area shape="rect" id="Node000003" href="$extrapolator_8hpp.html" title=" " alt="" coords="10,165,162,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,107,90,150,85,149,88,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="66,249,218,277"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="96,191,127,236,122,237,94,196"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="272,108,227,158,162,239,159,235,223,155,268,111"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="237,165,338,193"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="286,107,288,151,284,149,282,111"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="362,157,557,201"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="312,107,402,149,396,150,311,112"/>
 </map>

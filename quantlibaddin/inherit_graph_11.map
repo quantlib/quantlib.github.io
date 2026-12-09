@@ -1,7 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,45,236,70"/>
-<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_hazard_rate_curve.html" title=" " alt="" coords="284,5,485,45"/>
-<area shape="poly" id="edge34_Node000000_Node000001" title=" " alt="" coords="239,40,283,35,284,40,240,46"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_piecewise_hazard_rate_curve.html" title=" " alt="" coords="289,69,480,109"/>
-<area shape="poly" id="edge35_Node000000_Node000002" title=" " alt="" coords="239,69,289,75,289,80,239,74"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,48,236,76"/>
+<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_hazard_rate_curve.html" title=" " alt="" coords="284,5,484,50"/>
+<area shape="poly" id="edge34_Node000000_Node000001" title=" " alt="" coords="245,43,286,40,281,41,246,49"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_piecewise_hazard_rate_curve.html" title=" " alt="" coords="289,75,478,119"/>
+<area shape="poly" id="edge35_Node000000_Node000002" title=" " alt="" coords="246,76,291,84,286,85,245,81"/>
 </map>

@@ -1,9 +1,9 @@
 <map id="QuantLibAddin::FixedRateBond" name="QuantLibAddin::FixedRateBond">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,240,228,265"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_bond.html" title=" " alt="" coords="37,167,196,192"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,206,119,240,114,240,114,206"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_instrument.html" title=" " alt="" coords="19,93,215,119"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,132,119,167,114,167,114,132"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="11,5,222,45"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="119,59,119,93,114,93,114,59"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,249,227,277"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_bond.html" title=" " alt="" coords="37,174,195,201"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,215,118,250,114,248,114,219"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_instrument.html" title=" " alt="" coords="18,98,214,126"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="117,139,119,174,113,172,115,144"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="11,5,221,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="117,63,119,98,113,97,115,68"/>
 </map>

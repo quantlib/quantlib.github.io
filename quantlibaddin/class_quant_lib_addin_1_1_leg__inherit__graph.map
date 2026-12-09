@@ -1,21 +1,21 @@
 <map id="QuantLibAddin::Leg" name="QuantLibAddin::Leg">
-<area shape="rect" id="Node000001" title=" " alt="" coords="264,179,412,204"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_cms_leg.html" title=" " alt="" coords="490,5,667,31"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="350,165,392,101,423,68,459,40,488,26,491,31,461,44,426,72,396,105,354,168"/>
-<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_cms_zero_leg.html" title=" " alt="" coords="475,55,682,80"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="358,166,402,126,429,106,459,89,490,78,491,83,461,94,432,110,405,130,362,170"/>
-<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_digital_cms_leg.html" title=" " alt="" coords="469,104,689,129"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="377,170,459,138,503,127,504,132,461,143,379,175"/>
-<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_digital_ibor_leg.html" title=" " alt="" coords="471,153,687,179"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="425,179,470,175,471,180,426,185"/>
-<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_fixed_rate_leg.html" title=" " alt="" coords="473,203,685,228"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="426,197,473,202,472,207,425,203"/>
-<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_ibor_leg.html" title=" " alt="" coords="492,252,665,277"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="380,207,461,238,505,249,504,254,459,243,378,212"/>
-<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_multi_phase_leg.html" title=" " alt="" coords="469,301,689,327"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="363,212,406,252,433,271,461,288,491,299,490,304,459,292,430,276,402,256,359,216"/>
-<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_range_accrual_leg.html" title=" " alt="" coords="460,351,697,376"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="354,214,396,277,426,310,461,337,485,348,483,353,459,342,423,314,392,280,350,217"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,171,216,211"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="230,189,264,189,264,194,230,194"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="263,188,410,216"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_cms_leg.html" title=" " alt="" coords="488,5,664,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="349,172,391,107,421,72,457,44,490,30,486,33,459,48,425,76,395,110,353,176"/>
+<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_cms_zero_leg.html" title=" " alt="" coords="473,57,679,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="358,175,401,134,428,113,457,95,492,84,487,87,459,100,431,117,404,138,361,179"/>
+<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_digital_cms_leg.html" title=" " alt="" coords="466,109,686,137"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="379,179,457,147,504,137,500,139,459,152,381,184"/>
+<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_digital_ibor_leg.html" title=" " alt="" coords="468,161,684,189"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="424,189,470,186,465,188,426,195"/>
+<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_fixed_rate_leg.html" title=" " alt="" coords="470,213,682,241"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="425,209,473,215,467,216,425,214"/>
+<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_ibor_leg.html" title=" " alt="" coords="490,265,662,293"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="382,220,459,250,505,265,500,265,457,255,381,225"/>
+<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_multi_phase_leg.html" title=" " alt="" coords="466,317,686,345"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="361,225,405,266,431,285,459,302,492,317,487,317,457,307,428,290,402,270,360,230"/>
+<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_range_accrual_leg.html" title=" " alt="" coords="458,369,694,397"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="353,227,395,293,425,326,459,354,486,369,480,368,457,359,421,330,391,296,350,232"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,180,215,224"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="230,199,265,201,260,203,231,204"/>
 </map>

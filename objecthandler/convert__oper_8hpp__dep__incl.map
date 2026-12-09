@@ -1,14 +1,14 @@
 <map id="convert_oper.hpp" name="convert_oper.hpp">
-<area shape="rect" id="Node000001" title="Class ConvertOper &#45; Perform datatype conversions of OPERs." alt="" coords="84,5,219,31"/>
-<area shape="rect" id="Node000002" href="$opertomatrix_8hpp.html" title="Conversion function operToMatrix &#45; convert an OPER to a matrix." alt="" coords="5,79,140,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,42,87,80,84,76,127,38"/>
-<area shape="rect" id="Node000006" href="$opertovector_8hpp.html" title="Conversion function operToVector &#45; convert an OPER to a std::vector." alt="" coords="164,79,296,104"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="176,38,219,76,215,80,172,42"/>
-<area shape="rect" id="Node000003" href="$all_8hpp.html" title="#includes for all Excel conversion functions" alt="" coords="118,152,185,177"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,111,140,150,137,154,94,115"/>
-<area shape="rect" id="Node000004" href="$objecthandlerxl_8hpp.html" title="#includes for all functionality in ObjectHandler" alt="" coords="76,225,227,251"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="154,191,154,225,149,225,149,191"/>
-<area shape="rect" id="Node000005" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="112,299,191,324"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="154,264,154,299,149,299,149,264"/>
-<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="209,115,166,154,162,150,205,111"/>
+<area shape="rect" id="Node000001" title="Class ConvertOper &#45; Perform datatype conversions of OPERs." alt="" coords="84,5,218,33"/>
+<area shape="rect" id="Node000002" href="$opertomatrix_8hpp.html" title="Conversion function operToMatrix &#45; convert an OPER to a matrix." alt="" coords="5,81,140,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,46,89,82,84,79,127,42"/>
+<area shape="rect" id="Node000006" href="$opertovector_8hpp.html" title="Conversion function operToVector &#45; convert an OPER to a std::vector." alt="" coords="164,81,296,109"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="176,41,218,80,213,81,176,47"/>
+<area shape="rect" id="Node000003" href="$all_8hpp.html" title="includes for all Excel conversion functions" alt="" coords="118,157,184,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,117,140,155,135,157,98,122"/>
+<area shape="rect" id="Node000004" href="$objecthandlerxl_8hpp.html" title="includes for all functionality in ObjectHandler" alt="" coords="76,232,226,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="153,198,154,233,149,231,150,202"/>
+<area shape="rect" id="Node000005" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="112,308,190,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="153,274,154,309,149,306,149,278"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="203,121,167,158,163,154,206,118"/>
 </map>

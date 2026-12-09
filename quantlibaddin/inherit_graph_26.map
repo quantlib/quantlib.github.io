@@ -1,7 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,42,160,67"/>
-<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_levenberg_marquardt.html" title=" " alt="" coords="208,5,401,45"/>
-<area shape="poly" id="edge84_Node000000_Node000001" title=" " alt="" coords="173,40,207,35,208,41,174,45"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_simplex.html" title=" " alt="" coords="215,70,394,95"/>
-<area shape="poly" id="edge85_Node000000_Node000002" title=" " alt="" coords="174,63,216,69,215,74,173,69"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,44,160,72"/>
+<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_levenberg_marquardt.html" title=" " alt="" coords="208,5,400,50"/>
+<area shape="poly" id="edge83_Node000000_Node000001" title=" " alt="" coords="175,43,210,40,205,42,176,48"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_simplex.html" title=" " alt="" coords="215,74,392,102"/>
+<area shape="poly" id="edge84_Node000000_Node000002" title=" " alt="" coords="175,68,217,76,212,76,175,73"/>
 </map>
