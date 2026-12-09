@@ -1,7 +1,7 @@
 <map id="symmetricschurdecomposition.hpp" name="symmetricschurdecomposition.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="69,5,320,33"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,90,157,117"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,33,113,83,110,78,174,34"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="180,81,435,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,31,268,71,263,72,212,36"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="69,5,320,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,86,157,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,33,111,80,108,76,176,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="182,79,437,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,29,272,69,269,73,210,33"/>
 </map>

@@ -1,27 +1,27 @@
 <map id="gensrc.addins.addin.Addin" name="gensrc.addins.addin.Addin">
-<area shape="rect" id="Node000001" title=" " alt="" coords="394,256,586,284"/>
-<area shape="rect" id="Node000004" href="$classgensrc_1_1addins_1_1c_1_1_c_addin.html" title=" " alt="" coords="665,5,837,33"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="499,240,518,196,546,143,584,89,607,65,633,44,667,29,662,32,636,48,611,69,588,92,551,146,522,199,504,243"/>
-<area shape="rect" id="Node000005" href="$classgensrc_1_1addins_1_1calc_1_1_calc_addin.html" title=" " alt="" coords="646,57,856,85"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="504,241,525,207,555,168,591,128,633,96,663,84,658,87,636,100,594,132,559,171,530,210,508,244"/>
-<area shape="rect" id="Node000006" href="$classgensrc_1_1addins_1_1cpp_1_1_cpp_addin.html" title=" " alt="" coords="649,109,853,137"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="513,242,565,194,598,169,633,147,668,136,664,139,636,152,601,173,568,198,516,246"/>
-<area shape="rect" id="Node000007" href="$classgensrc_1_1addins_1_1doxygen_1_1_doxygen.html" title=" " alt="" coords="634,161,868,189"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="528,246,578,221,633,198,674,188,670,191,635,203,580,226,531,251"/>
-<area shape="rect" id="Node000008" href="$classgensrc_1_1addins_1_1enumerations_1_1_enumerations.html" title=" " alt="" coords="646,213,856,258"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="601,252,649,248,643,250,603,258"/>
-<area shape="rect" id="Node000009" href="$classgensrc_1_1addins_1_1excel_1_1_excel_addin.html" title=" " alt="" coords="656,282,846,327"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="602,282,659,291,653,292,602,287"/>
-<area shape="rect" id="Node000010" href="$classgensrc_1_1addins_1_1guile_1_1_guile_addin.html" title=" " alt="" coords="658,352,844,396"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="531,289,635,337,670,351,665,351,633,342,531,294"/>
-<area shape="rect" id="Node000011" href="$classgensrc_1_1addins_1_1loop_1_1_loop.html" title=" " alt="" coords="662,420,840,448"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="512,294,564,352,598,381,636,406,664,420,659,420,633,411,595,386,561,356,510,299"/>
-<area shape="rect" id="Node000012" href="$classgensrc_1_1addins_1_1serialization_1_1_serialization.html" title=" " alt="" coords="651,472,851,516"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="506,295,528,333,557,376,593,420,636,457,657,471,652,470,633,461,589,424,553,379,524,336,504,300"/>
-<area shape="rect" id="Node000013" href="$classgensrc_1_1addins_1_1valueobjects_1_1_value_objects.html" title=" " alt="" coords="650,541,852,586"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="501,296,519,347,547,409,585,472,609,501,636,526,655,541,650,540,633,531,605,505,581,476,542,412,514,349,498,301"/>
-<area shape="rect" id="Node000002" href="$classgensrc_1_1serialization_1_1serializable_1_1_serializable.html" title=" " alt="" coords="115,248,346,292"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="361,267,396,269,391,271,362,272"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,256,67,284"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,268,116,268,112,272,84,272"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="396,243,589,268"/>
+<area shape="rect" id="Node000004" href="$classgensrc_1_1addins_1_1c_1_1_c_addin.html" title=" " alt="" coords="668,5,841,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="501,229,520,187,549,135,587,83,610,60,636,40,667,25,669,30,639,44,614,64,591,87,553,138,525,189,506,231"/>
+<area shape="rect" id="Node000005" href="$classgensrc_1_1addins_1_1calc_1_1_calc_addin.html" title=" " alt="" coords="649,55,860,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="506,230,527,197,557,159,593,121,636,89,661,78,664,83,639,94,597,125,561,162,531,200,510,233"/>
+<area shape="rect" id="Node000006" href="$classgensrc_1_1addins_1_1cpp_1_1_cpp_addin.html" title=" " alt="" coords="652,104,857,129"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="514,230,566,183,600,159,636,138,667,127,669,132,638,143,603,163,570,187,517,234"/>
+<area shape="rect" id="Node000007" href="$classgensrc_1_1addins_1_1doxygen_1_1_doxygen.html" title=" " alt="" coords="637,153,872,179"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="529,234,579,211,637,189,683,176,685,181,638,194,582,216,532,239"/>
+<area shape="rect" id="Node000008" href="$classgensrc_1_1addins_1_1enumerations_1_1_enumerations.html" title=" " alt="" coords="649,203,860,243"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="602,239,649,234,649,239,603,245"/>
+<area shape="rect" id="Node000009" href="$classgensrc_1_1addins_1_1excel_1_1_excel_addin.html" title=" " alt="" coords="659,267,850,307"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="603,266,659,273,659,278,603,271"/>
+<area shape="rect" id="Node000010" href="$classgensrc_1_1addins_1_1guile_1_1_guile_addin.html" title=" " alt="" coords="661,331,848,371"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="533,272,638,317,675,329,673,334,636,322,531,276"/>
+<area shape="rect" id="Node000011" href="$classgensrc_1_1addins_1_1loop_1_1_loop.html" title=" " alt="" coords="665,396,844,421"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="515,277,567,330,601,358,639,381,671,393,669,398,636,386,598,362,564,334,511,281"/>
+<area shape="rect" id="Node000012" href="$classgensrc_1_1addins_1_1serialization_1_1_serialization.html" title=" " alt="" coords="655,446,855,486"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="510,279,531,314,560,355,596,397,639,432,661,444,659,448,636,436,593,401,556,359,526,317,505,282"/>
+<area shape="rect" id="Node000013" href="$classgensrc_1_1addins_1_1valueobjects_1_1_value_objects.html" title=" " alt="" coords="653,510,856,550"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="504,280,522,327,550,385,589,445,612,472,639,496,658,508,655,512,636,500,609,476,585,448,545,388,517,329,499,282"/>
+<area shape="rect" id="Node000002" href="$classgensrc_1_1serialization_1_1serializable_1_1_serializable.html" title=" " alt="" coords="116,235,348,275"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="362,253,396,253,396,258,362,258"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,243,68,268"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="82,253,116,253,116,258,82,258"/>
 </map>

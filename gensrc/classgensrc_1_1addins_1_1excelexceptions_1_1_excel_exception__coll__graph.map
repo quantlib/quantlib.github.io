@@ -1,7 +1,7 @@
 <map id="gensrc.addins.excelexceptions.ExcelException" name="gensrc.addins.excelexceptions.ExcelException">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,174,231,218"/>
-<area shape="rect" id="Node000002" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="9,81,227,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,139,120,175,116,172,116,143"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="75,5,161,33"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="119,46,121,81,115,80,117,51"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,232,207"/>
+<area shape="rect" id="Node000002" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="9,79,228,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,133,121,166,116,166,116,133"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="75,5,162,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="121,44,121,79,116,79,116,44"/>
 </map>

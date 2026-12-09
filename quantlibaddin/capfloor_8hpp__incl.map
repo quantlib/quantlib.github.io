@@ -1,9 +1,9 @@
 <map id="capfloor.hpp" name="capfloor.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="153,5,253,33"/>
-<area shape="rect" id="Node000002" href="$baseinstruments_8hpp.html" title=" " alt="" coords="5,81,188,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,35,129,74,126,70,186,32"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="212,81,410,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="223,31,282,72,277,72,222,36"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="21,157,172,184"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="98,107,99,142,94,140,95,111"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="153,5,254,31"/>
+<area shape="rect" id="Node000002" href="$baseinstruments_8hpp.html" title=" " alt="" coords="5,79,188,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,33,127,73,124,69,185,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="212,79,411,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="222,28,284,69,281,73,219,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="21,152,173,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,104,99,138,94,138,94,104"/>
 </map>

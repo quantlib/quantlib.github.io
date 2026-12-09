@@ -136,9 +136,12 @@ Overview</h1>
 1.4 ORE (QuantLib and QuantExt)</h2>
 <p>QuantLib and QuantExt are obtained from ORE, the Open Source Risk Engine:</p>
 <p><a href="https://github.com/OpenSourceRisk/Engine">https://github.com/OpenSourceRisk/Engine</a></p>
-<p>ORE carries the OpenSourceRisk fork of QuantLib as a git submodule, so a source download of ORE does not by itself contain QuantLib. The simplest approach is to clone ORE with its submodules directly into the build root, in a folder named <span class="tt">ore</span>:</p>
-<pre class="fragment">git clone --recurse-submodules https://github.com/OpenSourceRisk/Engine.git ore
-</pre><p>If you download source archives instead, download ORE and the OpenSourceRisk fork of QuantLib (<a href="https://github.com/OpenSourceRisk/QuantLib">https://github.com/OpenSourceRisk/QuantLib</a>) separately, unpack ORE into <span class="tt">ore</span>, and unpack QuantLib into <span class="tt">ore\<a class="el" href="namespace_quant_lib.html">QuantLib</a></span>, removing any version suffix from the folder names. Use the ORE version recommended in the release notes for this release.</p>
+<p>This release was built and tested against ORE v1.8.18.0. ORE carries the OpenSourceRisk fork of QuantLib as a git submodule, so a source download of ORE does not by itself contain QuantLib. The simplest approach is to clone ORE at tag <span class="tt">v1.8.18.0</span> with its submodules directly into the build root, in a folder named <span class="tt">ore</span>:</p>
+<pre class="fragment">git clone --recurse-submodules --branch v1.8.18.0 https://github.com/OpenSourceRisk/Engine.git ore
+</pre><p>If you download source archives instead, you need ORE v1.8.18.0 and the matching OpenSourceRisk fork of QuantLib, i.e. commit 5e7598467 (the commit that ORE v1.8.18.0 pins as its <span class="tt"><a class="el" href="namespace_quant_lib.html">QuantLib</a></span> submodule):</p>
+<pre class="fragment">https://github.com/OpenSourceRisk/Engine/archive/refs/tags/v1.8.18.0.zip
+https://github.com/OpenSourceRisk/QuantLib/archive/5e7598467121d3752db44a7c450d3d03ccaf9106.zip
+</pre><p>Unpack ORE into <span class="tt">ore</span> and QuantLib into <span class="tt">ore\<a class="el" href="namespace_quant_lib.html">QuantLib</a></span> (replacing the empty <span class="tt"><a class="el" href="namespace_quant_lib.html">QuantLib</a></span> folder of the ORE archive, if present), renaming the unpacked folders: <span class="tt">Engine-1.8.18.0</span> becomes <span class="tt">ore</span> and <span class="tt">QuantLib-5e7598467121d3752db44a7c450d3d03ccaf9106</span> becomes <span class="tt"><a class="el" href="namespace_quant_lib.html">QuantLib</a></span>.</p>
 <p>After this step the build root contains:</p>
 <pre class="fragment">ore\QuantLib
 ore\QuantExt
@@ -148,11 +151,12 @@ ore\QuantExt
 2.1 Download</h2>
 <h3 class="doxsection"><a class="anchor" id="build_cpp_vs_directories"></a>
 2.1.1 Directories</h3>
-<p>The Visual Studio project files for QuantLibAddin rely on relative pathnames to refer to the prerequisite projects ORE (QuantLib and QuantExt), gensrc, and ObjectHandler. In order for this to work, these projects must reside in the directory layout shown below, and the folder names must not include version numbers (e.g. <code>ore</code> not <code>Engine-1.8.17.0</code>). The combined archive already contains gensrc, ObjectHandler and QuantLibAddin in the correct layout, so you only need to add ORE in the <span class="tt">ore</span> folder.</p>
+<p>The Visual Studio project files for QuantLibAddin rely on relative pathnames to refer to the prerequisite projects ORE (QuantLib and QuantExt), gensrc, and ObjectHandler. In order for this to work, these projects must reside in the directory layout shown below, and the folder names must not include version numbers (e.g. <code>ore</code> not <code>Engine-1.8.18.0</code>). The combined archive already contains gensrc, ObjectHandler and QuantLibAddin in the correct layout, so you only need to add ORE in the <span class="tt">ore</span> folder.</p>
 <p>Choose a parent directory on your hard drive under which the build tree will live. You can use any path; for purposes of this tutorial the parent directory is <span class="tt">C:\</span>, so the build root becomes <span class="tt">C:\QuantLibAddin-1.42.1</span>. The archive already includes the <span class="tt">QuantLibAddin-1.42.1</span> folder, so you uncompress it <em>into the parent</em> rather than into a folder that is itself named <span class="tt">QuantLibAddin-1.42.1</span>. After unpacking (below) you should have the following directory structure: </p><pre class="fragment">C:\QuantLibAddin-1.42.1\gensrc
 C:\QuantLibAddin-1.42.1\ObjectHandler
 C:\QuantLibAddin-1.42.1\ore\QuantLib
 C:\QuantLibAddin-1.42.1\ore\QuantExt
+C:\QuantLibAddin-1.42.1\QuantExt (Visual Studio project for ore\QuantExt)
 C:\QuantLibAddin-1.42.1\QuantLibAddin
 </pre><h3 class="doxsection"><a class="anchor" id="build_cpp_vs_uncompress"></a>
 2.1.2 Uncompress the Source Code</h3>
@@ -279,8 +283,12 @@ int main()
 </pre><p>The simplest way to build your program is with cmake: add your executable to a cmake project that includes the build root with <span class="tt">add_subdirectory</span>, and link it to the target <span class="tt">QuantLibAddin::QuantLibObjects</span>, which brings in the include paths and libraries of QuantLibAddin, ObjectHandler, QuantExt and QuantLib. The <span class="tt">QLADemo</span> client in <span class="tt">QuantLibAddin/Clients/Cpp</span> is an example.</p>
 <div align="center"><small><a href="tutorials.html">back to tutorials index</a></small></div> </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- HTML footer for doxygen 1.8.7-->
+<!-- HTML footer for doxygen 1.15 (pinned in .github/workflows/build-docs.yml).
+     Doxygen 1.15 opens <div id="doc-content"> after the header, so the first
+     </div> below closes it.  Doxygen 1.9.8 does not open that div: with 1.9.8,
+     remove that line or the page layout breaks. -->
 <!-- start footer part -->
+</div><!-- doc-content -->
             </div>
             <div class='clearfix'></div>
 <div id="footer">reposit logo <a href="http://www.reposit.be">copyright &#169; 2015 reposit Ltd Dublin</a><br>all other content <a href="license.html">copyright &#169; 2004-2026 The QuantLib Group</a></div>

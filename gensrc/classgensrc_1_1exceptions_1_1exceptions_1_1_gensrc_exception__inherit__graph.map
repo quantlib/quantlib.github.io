@@ -1,91 +1,91 @@
 <map id="gensrc.exceptions.exceptions.GensrcException" name="gensrc.exceptions.exceptions.GensrcException">
-<area shape="rect" id="Node000001" title=" " alt="" coords="139,803,357,847"/>
-<area shape="rect" id="Node000003" href="$classgensrc_1_1addins_1_1cppexceptions_1_1_cpp_exception.html" title=" " alt="" coords="434,109,647,154"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="250,787,267,649,298,463,319,369,343,283,371,213,387,185,403,164,435,145,432,149,407,168,391,188,376,215,348,285,324,370,304,464,273,650,256,788"/>
-<area shape="rect" id="Node000004" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_exception.html" title=" " alt="" coords="428,179,653,223"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="249,786,259,691,284,561,304,490,330,418,362,350,403,286,421,266,441,248,488,222,485,226,445,253,424,270,407,289,367,352,335,420,309,491,289,562,264,692,254,787"/>
-<area shape="rect" id="Node000009" href="$classgensrc_1_1addins_1_1serializationexceptions_1_1_serialization_exception.html" title=" " alt="" coords="405,300,675,345"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="249,787,260,704,286,593,305,534,331,476,363,421,403,372,424,356,450,343,446,347,427,360,407,376,368,424,336,479,310,536,291,595,265,705,254,788"/>
-<area shape="rect" id="Node000011" href="$classgensrc_1_1categories_1_1exceptions_1_1_category_exception.html" title=" " alt="" coords="432,387,648,431"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="255,787,273,722,302,641,345,554,372,514,403,476,436,450,476,430,473,434,439,454,407,480,377,517,350,557,307,643,278,724,260,788"/>
-<area shape="rect" id="Node000013" href="$classgensrc_1_1configuration_1_1exceptions_1_1_configuration_exception.html" title=" " alt="" coords="424,491,656,535"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="278,790,519,534,516,538,283,792"/>
-<area shape="rect" id="Node000016" href="$classgensrc_1_1functions_1_1exceptions_1_1_function_exception.html" title=" " alt="" coords="436,699,644,743"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="325,795,477,742,473,746,329,799"/>
-<area shape="rect" id="Node000021" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_exception.html" title=" " alt="" coords="429,907,651,951"/>
-<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="326,850,477,905,473,907,328,855"/>
-<area shape="rect" id="Node000026" href="$classgensrc_1_1patterns_1_1exceptions_1_1_pattern_exception.html" title=" " alt="" coords="440,1115,641,1159"/>
-<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="281,856,520,1113,515,1115,281,862"/>
-<area shape="rect" id="Node000029" href="$classgensrc_1_1rules_1_1exceptions_1_1_rule_exception.html" title=" " alt="" coords="450,1219,630,1263"/>
-<area shape="poly" id="edge28_Node000001_Node000029" title=" " alt="" coords="257,860,278,926,307,1007,350,1093,377,1133,407,1170,439,1196,477,1217,472,1219,436,1200,403,1174,372,1136,345,1096,302,1009,273,928,257,865"/>
-<area shape="rect" id="Node000031" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_exception.html" title=" " alt="" coords="426,1496,654,1541"/>
-<area shape="poly" id="edge30_Node000001_Node000031" title=" " alt="" coords="260,859,318,1041,360,1158,407,1275,471,1400,527,1495,522,1496,467,1403,403,1277,355,1160,313,1043,260,865"/>
-<area shape="rect" id="Node000039" href="$classgensrc_1_1types_1_1exceptions_1_1_type_exception.html" title=" " alt="" coords="448,1843,632,1887"/>
-<area shape="poly" id="edge38_Node000001_Node000039" title=" " alt="" coords="255,860,276,979,308,1151,352,1351,408,1552,438,1637,472,1719,530,1842,525,1842,467,1721,433,1639,402,1554,347,1352,302,1152,271,980,254,865"/>
-<area shape="rect" id="Node000043" href="$classgensrc_1_1utilities_1_1exceptions_1_1_utilities_exception.html" title=" " alt="" coords="442,2016,638,2061"/>
-<area shape="poly" id="edge42_Node000001_Node000043" title=" " alt="" coords="252,860,270,1069,300,1373,321,1532,346,1681,375,1807,391,1858,407,1898,429,1933,455,1965,510,2016,505,2015,452,1968,425,1936,403,1901,386,1860,370,1808,341,1682,316,1533,295,1373,264,1069,251,865"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,811,91,839"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,823,140,823,136,827,108,827"/>
-<area shape="rect" id="Node000005" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_cell_name_exception.html" title=" " alt="" coords="751,5,977,50"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="664,171,674,164,685,152,691,140,697,114,702,87,709,73,722,60,753,43,749,48,725,64,714,76,707,89,702,115,696,142,689,155,677,168,669,174"/>
-<area shape="rect" id="Node000006" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_parameter_count_exception.html" title=" " alt="" coords="751,75,977,119"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="658,171,674,164,698,147,722,129,755,118,751,122,725,134,701,151,677,169,662,175"/>
-<area shape="rect" id="Node000007" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_parameter_length_exception.html" title=" " alt="" coords="748,144,980,189"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="667,185,750,177,746,180,670,189"/>
-<area shape="rect" id="Node000008" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_string_length_exception.html" title=" " alt="" coords="751,213,977,258"/>
-<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="667,212,753,222,749,225,670,217"/>
-<area shape="rect" id="Node000010" href="$classgensrc_1_1addins_1_1serializationexceptions_1_1_invalid_class_exception.html" title=" " alt="" coords="729,283,999,327"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="689,312,730,311,726,314,693,316"/>
-<area shape="rect" id="Node000012" href="$classgensrc_1_1categories_1_1exceptions_1_1_duplicate_name_exception.html" title=" " alt="" coords="756,352,972,397"/>
-<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="662,394,758,384,754,388,665,398"/>
-<area shape="rect" id="Node000014" href="$classgensrc_1_1configuration_1_1exceptions_1_1_invalid_core_path_exception.html" title=" " alt="" coords="748,421,980,466"/>
-<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="661,485,758,465,754,468,665,489"/>
-<area shape="rect" id="Node000015" href="$classgensrc_1_1configuration_1_1exceptions_1_1_invalid_relative_path_exception.html" title=" " alt="" coords="748,491,980,535"/>
-<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="671,511,750,511,745,515,673,515"/>
-<area shape="rect" id="Node000017" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_loop_default_exception.html" title=" " alt="" coords="753,560,975,605"/>
-<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="585,688,649,650,722,615,759,604,755,607,724,619,652,655,589,692"/>
-<area shape="rect" id="Node000018" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_loop_non_vector_exception.html" title=" " alt="" coords="743,629,985,674"/>
-<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="658,693,758,673,754,676,661,698"/>
-<area shape="rect" id="Node000019" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_loop_parameter_exception.html" title=" " alt="" coords="743,699,985,743"/>
-<area shape="poly" id="edge18_Node000016_Node000019" title=" " alt="" coords="658,719,745,720,741,722,661,723"/>
-<area shape="rect" id="Node000020" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_return_non_vector_exception.html" title=" " alt="" coords="737,768,991,813"/>
-<area shape="poly" id="edge19_Node000016_Node000020" title=" " alt="" coords="658,744,759,766,754,769,660,749"/>
-<area shape="rect" id="Node000022" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_duplicate_name_exception.html" title=" " alt="" coords="737,837,991,882"/>
-<area shape="poly" id="edge21_Node000021_Node000022" title=" " alt="" coords="661,901,759,881,754,884,664,905"/>
-<area shape="rect" id="Node000023" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_illegal_name_exception.html" title=" " alt="" coords="748,907,980,951"/>
-<area shape="poly" id="edge22_Node000021_Node000023" title=" " alt="" coords="665,927,750,928,746,930,668,931"/>
-<area shape="rect" id="Node000024" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_name_capitalization_exception.html" title=" " alt="" coords="723,976,1005,1021"/>
-<area shape="poly" id="edge23_Node000021_Node000024" title=" " alt="" coords="662,953,759,974,754,977,664,958"/>
-<area shape="rect" id="Node000025" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_name_null_exception.html" title=" " alt="" coords="753,1045,975,1090"/>
-<area shape="poly" id="edge24_Node000021_Node000025" title=" " alt="" coords="587,957,652,995,724,1031,760,1044,755,1046,722,1035,649,1000,588,963"/>
-<area shape="rect" id="Node000027" href="$classgensrc_1_1patterns_1_1exceptions_1_1_singleton_call_exception.html" title=" " alt="" coords="763,1115,965,1159"/>
-<area shape="poly" id="edge26_Node000026_Node000027" title=" " alt="" coords="655,1135,765,1136,761,1138,658,1139"/>
-<area shape="rect" id="Node000028" href="$classgensrc_1_1patterns_1_1exceptions_1_1_singleton_override_new_exception.html" title=" " alt="" coords="748,1184,980,1229"/>
-<area shape="poly" id="edge27_Node000026_Node000028" title=" " alt="" coords="655,1159,759,1182,754,1184,657,1164"/>
-<area shape="rect" id="Node000030" href="$classgensrc_1_1rules_1_1exceptions_1_1_rule_code_invalid_exception.html" title=" " alt="" coords="768,1253,960,1298"/>
-<area shape="poly" id="edge29_Node000029_Node000030" title=" " alt="" coords="644,1250,771,1264,766,1267,646,1255"/>
-<area shape="rect" id="Node000032" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_convert_boolean_exception.html" title=" " alt="" coords="729,1323,999,1367"/>
-<area shape="poly" id="edge31_Node000031_Node000032" title=" " alt="" coords="574,1484,639,1429,680,1401,722,1377,755,1366,750,1369,724,1382,682,1406,643,1433,577,1487"/>
-<area shape="rect" id="Node000033" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_creator_exception.html" title=" " alt="" coords="750,1392,978,1437"/>
-<area shape="poly" id="edge32_Node000031_Node000033" title=" " alt="" coords="609,1487,723,1446,766,1436,762,1439,724,1452,612,1492"/>
-<area shape="rect" id="Node000034" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_dict_exception.html" title=" " alt="" coords="750,1461,978,1506"/>
-<area shape="poly" id="edge33_Node000031_Node000034" title=" " alt="" coords="668,1502,753,1495,748,1497,670,1507"/>
-<area shape="rect" id="Node000035" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_duplicate_key_exception.html" title=" " alt="" coords="738,1531,990,1575"/>
-<area shape="poly" id="edge34_Node000031_Node000035" title=" " alt="" coords="668,1530,740,1539,735,1540,670,1535"/>
-<area shape="rect" id="Node000036" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_element_missing_exception.html" title=" " alt="" coords="729,1600,999,1645"/>
-<area shape="poly" id="edge35_Node000031_Node000036" title=" " alt="" coords="610,1544,724,1585,767,1599,761,1600,723,1590,611,1550"/>
-<area shape="rect" id="Node000037" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_override_exception.html" title=" " alt="" coords="750,1669,978,1714"/>
-<area shape="poly" id="edge36_Node000031_Node000037" title=" " alt="" coords="576,1549,643,1604,682,1631,724,1655,755,1668,750,1669,722,1659,680,1636,639,1608,575,1554"/>
-<area shape="rect" id="Node000038" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_parse_exception.html" title=" " alt="" coords="750,1739,978,1783"/>
-<area shape="poly" id="edge37_Node000031_Node000038" title=" " alt="" coords="563,1551,592,1593,629,1640,674,1685,725,1724,753,1739,747,1740,722,1729,670,1689,625,1643,588,1596,562,1557"/>
-<area shape="rect" id="Node000040" href="$classgensrc_1_1types_1_1exceptions_1_1_invalid_native_type_exception.html" title=" " alt="" coords="763,1808,965,1853"/>
-<area shape="poly" id="edge39_Node000039_Node000040" title=" " alt="" coords="647,1851,765,1840,760,1842,648,1856"/>
-<area shape="rect" id="Node000041" href="$classgensrc_1_1types_1_1exceptions_1_1_invalid_super_type_name_exception.html" title=" " alt="" coords="746,1877,982,1922"/>
-<area shape="poly" id="edge40_Node000039_Node000041" title=" " alt="" coords="647,1874,748,1887,743,1887,648,1879"/>
-<area shape="rect" id="Node000042" href="$classgensrc_1_1types_1_1exceptions_1_1_invalid_type_name_exception.html" title=" " alt="" coords="765,1947,963,1991"/>
-<area shape="poly" id="edge41_Node000039_Node000042" title=" " alt="" coords="611,1891,724,1932,767,1946,762,1946,723,1937,610,1896"/>
-<area shape="rect" id="Node000044" href="$classgensrc_1_1utilities_1_1exceptions_1_1_utilities_serialization_exception.html" title=" " alt="" coords="755,2016,973,2061"/>
-<area shape="poly" id="edge43_Node000043_Node000044" title=" " alt="" coords="654,2036,758,2038,752,2039,654,2041"/>
-<area shape="rect" id="Node000045" href="$classgensrc_1_1utilities_1_1exceptions_1_1_utilities_serialization_list_exception.html" title=" " alt="" coords="744,2085,984,2130"/>
-<area shape="poly" id="edge44_Node000043_Node000045" title=" " alt="" coords="654,2060,759,2085,754,2085,653,2065"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="140,741,359,781"/>
+<area shape="rect" id="Node000003" href="$classgensrc_1_1addins_1_1cppexceptions_1_1_cpp_exception.html" title=" " alt="" coords="435,125,649,165"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,727,271,605,304,439,325,356,349,280,375,218,405,175,433,157,436,161,409,179,380,220,354,282,330,357,309,440,277,605,258,728"/>
+<area shape="rect" id="Node000004" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_exception.html" title=" " alt="" coords="429,189,655,229"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="249,727,256,635,265,575,279,509,298,442,325,375,360,312,405,255,425,239,447,227,450,232,428,244,409,259,365,315,330,377,303,443,284,511,270,576,261,636,254,728"/>
+<area shape="rect" id="Node000009" href="$classgensrc_1_1addins_1_1serializationexceptions_1_1_serialization_exception.html" title=" " alt="" coords="407,269,677,309"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="252,727,266,653,294,553,314,500,339,447,369,397,405,351,437,325,473,307,475,312,440,330,409,355,373,400,343,450,319,502,299,555,272,654,258,728"/>
+<area shape="rect" id="Node000011" href="$classgensrc_1_1categories_1_1exceptions_1_1_category_exception.html" title=" " alt="" coords="434,365,650,405"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="256,727,274,667,304,590,347,510,374,473,405,439,434,418,465,403,468,408,436,423,408,443,378,476,351,513,309,593,279,669,261,729"/>
+<area shape="rect" id="Node000013" href="$classgensrc_1_1configuration_1_1exceptions_1_1_configuration_exception.html" title=" " alt="" coords="425,453,659,493"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="279,730,518,492,522,495,282,734"/>
+<area shape="rect" id="Node000016" href="$classgensrc_1_1functions_1_1exceptions_1_1_function_exception.html" title=" " alt="" coords="438,645,646,685"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="323,734,479,683,481,688,325,739"/>
+<area shape="rect" id="Node000021" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_exception.html" title=" " alt="" coords="431,837,653,877"/>
+<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="325,783,481,835,479,840,323,788"/>
+<area shape="rect" id="Node000026" href="$classgensrc_1_1patterns_1_1exceptions_1_1_pattern_exception.html" title=" " alt="" coords="441,1029,643,1069"/>
+<area shape="poly" id="edge25_Node000001_Node000026" title=" " alt="" coords="282,789,522,1027,518,1031,279,793"/>
+<area shape="rect" id="Node000029" href="$classgensrc_1_1rules_1_1exceptions_1_1_rule_exception.html" title=" " alt="" coords="452,1125,632,1165"/>
+<area shape="poly" id="edge28_Node000001_Node000029" title=" " alt="" coords="262,794,280,854,310,929,353,1009,379,1046,408,1079,442,1105,478,1123,476,1128,439,1109,405,1083,375,1049,348,1011,305,931,275,855,256,796"/>
+<area shape="rect" id="Node000031" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_exception.html" title=" " alt="" coords="428,1381,656,1421"/>
+<area shape="poly" id="edge30_Node000001_Node000031" title=" " alt="" coords="263,793,320,960,361,1068,409,1176,473,1293,529,1380,525,1382,469,1296,404,1179,357,1070,315,962,258,795"/>
+<area shape="rect" id="Node000039" href="$classgensrc_1_1types_1_1exceptions_1_1_type_exception.html" title=" " alt="" coords="450,1701,634,1741"/>
+<area shape="poly" id="edge38_Node000001_Node000039" title=" " alt="" coords="259,795,277,903,309,1062,353,1247,409,1432,440,1512,474,1588,532,1700,527,1702,470,1590,435,1514,404,1434,348,1248,304,1063,272,904,253,796"/>
+<area shape="rect" id="Node000043" href="$classgensrc_1_1utilities_1_1exceptions_1_1_utilities_exception.html" title=" " alt="" coords="443,1861,641,1901"/>
+<area shape="poly" id="edge42_Node000001_Node000043" title=" " alt="" coords="256,795,272,985,303,1267,324,1414,349,1552,377,1668,393,1715,409,1752,431,1785,458,1814,512,1859,508,1863,454,1818,427,1788,404,1755,388,1717,372,1669,343,1553,319,1415,298,1267,266,986,250,795"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,749,92,774"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,759,140,759,140,764,106,764"/>
+<area shape="rect" id="Node000005" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_cell_name_exception.html" title=" " alt="" coords="753,5,980,45"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="666,183,676,175,688,161,694,147,699,117,703,86,710,70,724,55,752,38,755,43,727,59,715,73,708,87,704,118,700,149,692,164,679,179,669,187"/>
+<area shape="rect" id="Node000006" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_parameter_count_exception.html" title=" " alt="" coords="753,69,980,109"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="664,181,676,175,691,162,699,148,708,133,724,119,752,106,754,110,727,124,712,137,704,151,695,165,679,180,667,186"/>
+<area shape="rect" id="Node000007" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_parameter_length_exception.html" title=" " alt="" coords="751,133,983,173"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="668,185,750,171,751,176,669,190"/>
+<area shape="rect" id="Node000008" href="$classgensrc_1_1addins_1_1excelexceptions_1_1_excel_string_length_exception.html" title=" " alt="" coords="753,197,980,237"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="669,210,753,212,753,217,669,215"/>
+<area shape="rect" id="Node000010" href="$classgensrc_1_1addins_1_1serializationexceptions_1_1_invalid_class_exception.html" title=" " alt="" coords="731,261,1002,301"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="691,283,731,282,731,287,691,288"/>
+<area shape="rect" id="Node000012" href="$classgensrc_1_1categories_1_1exceptions_1_1_duplicate_name_exception.html" title=" " alt="" coords="759,325,975,365"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="663,368,758,356,759,361,664,373"/>
+<area shape="rect" id="Node000014" href="$classgensrc_1_1configuration_1_1exceptions_1_1_invalid_core_path_exception.html" title=" " alt="" coords="750,389,983,429"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="657,448,764,427,765,432,658,453"/>
+<area shape="rect" id="Node000015" href="$classgensrc_1_1configuration_1_1exceptions_1_1_invalid_relative_path_exception.html" title=" " alt="" coords="750,453,983,493"/>
+<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="672,471,750,471,750,476,672,476"/>
+<area shape="rect" id="Node000017" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_loop_default_exception.html" title=" " alt="" coords="755,517,978,557"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="586,636,650,600,724,567,762,555,764,560,726,572,652,605,588,640"/>
+<area shape="rect" id="Node000018" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_loop_non_vector_exception.html" title=" " alt="" coords="745,581,988,621"/>
+<area shape="poly" id="edge17_Node000016_Node000018" title=" " alt="" coords="657,640,764,619,765,624,658,645"/>
+<area shape="rect" id="Node000019" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_loop_parameter_exception.html" title=" " alt="" coords="745,645,988,685"/>
+<area shape="poly" id="edge18_Node000016_Node000019" title=" " alt="" coords="660,663,745,663,745,668,660,668"/>
+<area shape="rect" id="Node000020" href="$classgensrc_1_1functions_1_1exceptions_1_1_behavior_return_non_vector_exception.html" title=" " alt="" coords="739,709,994,749"/>
+<area shape="poly" id="edge19_Node000016_Node000020" title=" " alt="" coords="658,685,765,707,764,712,657,691"/>
+<area shape="rect" id="Node000022" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_duplicate_name_exception.html" title=" " alt="" coords="739,773,994,813"/>
+<area shape="poly" id="edge21_Node000021_Node000022" title=" " alt="" coords="657,832,764,811,765,816,658,837"/>
+<area shape="rect" id="Node000023" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_illegal_name_exception.html" title=" " alt="" coords="751,837,983,877"/>
+<area shape="poly" id="edge22_Node000021_Node000023" title=" " alt="" coords="667,855,750,855,750,860,667,860"/>
+<area shape="rect" id="Node000024" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_name_capitalization_exception.html" title=" " alt="" coords="725,901,1008,941"/>
+<area shape="poly" id="edge23_Node000021_Node000024" title=" " alt="" coords="658,877,765,899,764,904,657,883"/>
+<area shape="rect" id="Node000025" href="$classgensrc_1_1parameters_1_1exceptions_1_1_parameter_name_null_exception.html" title=" " alt="" coords="755,965,978,1005"/>
+<area shape="poly" id="edge24_Node000021_Node000025" title=" " alt="" coords="588,882,652,918,726,951,764,963,762,968,724,956,650,923,586,887"/>
+<area shape="rect" id="Node000027" href="$classgensrc_1_1patterns_1_1exceptions_1_1_singleton_call_exception.html" title=" " alt="" coords="765,1029,968,1069"/>
+<area shape="poly" id="edge26_Node000026_Node000027" title=" " alt="" coords="657,1047,765,1047,765,1052,657,1052"/>
+<area shape="rect" id="Node000028" href="$classgensrc_1_1patterns_1_1exceptions_1_1_singleton_override_new_exception.html" title=" " alt="" coords="751,1093,983,1133"/>
+<area shape="poly" id="edge27_Node000026_Node000028" title=" " alt="" coords="657,1069,765,1091,764,1096,656,1074"/>
+<area shape="rect" id="Node000030" href="$classgensrc_1_1rules_1_1exceptions_1_1_rule_code_invalid_exception.html" title=" " alt="" coords="771,1157,963,1197"/>
+<area shape="poly" id="edge29_Node000029_Node000030" title=" " alt="" coords="646,1153,771,1165,770,1171,645,1158"/>
+<area shape="rect" id="Node000032" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_convert_boolean_exception.html" title=" " alt="" coords="731,1221,1002,1261"/>
+<area shape="poly" id="edge31_Node000031_Node000032" title=" " alt="" coords="574,1370,641,1319,682,1293,724,1271,757,1259,759,1264,726,1276,684,1298,644,1324,578,1374"/>
+<area shape="rect" id="Node000033" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_creator_exception.html" title=" " alt="" coords="753,1285,981,1325"/>
+<area shape="poly" id="edge32_Node000031_Node000033" title=" " alt="" coords="607,1374,725,1335,770,1323,772,1328,726,1340,609,1379"/>
+<area shape="rect" id="Node000034" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_dict_exception.html" title=" " alt="" coords="753,1349,981,1389"/>
+<area shape="poly" id="edge33_Node000031_Node000034" title=" " alt="" coords="669,1386,752,1378,753,1383,670,1391"/>
+<area shape="rect" id="Node000035" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_duplicate_key_exception.html" title=" " alt="" coords="740,1413,993,1453"/>
+<area shape="poly" id="edge34_Node000031_Node000035" title=" " alt="" coords="670,1411,740,1418,740,1424,670,1417"/>
+<area shape="rect" id="Node000036" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_element_missing_exception.html" title=" " alt="" coords="731,1477,1002,1517"/>
+<area shape="poly" id="edge35_Node000031_Node000036" title=" " alt="" coords="609,1424,726,1463,772,1475,770,1480,725,1468,607,1429"/>
+<area shape="rect" id="Node000037" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_override_exception.html" title=" " alt="" coords="753,1541,981,1581"/>
+<area shape="poly" id="edge36_Node000031_Node000037" title=" " alt="" coords="578,1428,644,1479,684,1505,726,1527,759,1539,757,1544,724,1532,682,1510,641,1484,574,1433"/>
+<area shape="rect" id="Node000038" href="$classgensrc_1_1serialization_1_1exceptions_1_1_serialization_parse_exception.html" title=" " alt="" coords="753,1605,981,1645"/>
+<area shape="poly" id="edge37_Node000031_Node000038" title=" " alt="" coords="566,1432,594,1469,632,1512,676,1555,727,1591,754,1603,752,1608,724,1596,673,1559,628,1516,590,1472,562,1435"/>
+<area shape="rect" id="Node000040" href="$classgensrc_1_1types_1_1exceptions_1_1_invalid_native_type_exception.html" title=" " alt="" coords="765,1669,968,1709"/>
+<area shape="poly" id="edge39_Node000039_Node000040" title=" " alt="" coords="648,1708,765,1697,765,1702,648,1714"/>
+<area shape="rect" id="Node000041" href="$classgensrc_1_1types_1_1exceptions_1_1_invalid_super_type_name_exception.html" title=" " alt="" coords="749,1733,985,1773"/>
+<area shape="poly" id="edge40_Node000039_Node000041" title=" " alt="" coords="648,1729,749,1739,748,1744,648,1734"/>
+<area shape="rect" id="Node000042" href="$classgensrc_1_1types_1_1exceptions_1_1_invalid_type_name_exception.html" title=" " alt="" coords="767,1797,966,1837"/>
+<area shape="poly" id="edge41_Node000039_Node000042" title=" " alt="" coords="609,1744,726,1783,772,1795,770,1800,725,1788,607,1749"/>
+<area shape="rect" id="Node000044" href="$classgensrc_1_1utilities_1_1exceptions_1_1_utilities_serialization_exception.html" title=" " alt="" coords="757,1861,976,1901"/>
+<area shape="poly" id="edge43_Node000043_Node000044" title=" " alt="" coords="654,1879,757,1879,757,1884,654,1884"/>
+<area shape="rect" id="Node000045" href="$classgensrc_1_1utilities_1_1exceptions_1_1_utilities_serialization_list_exception.html" title=" " alt="" coords="746,1925,987,1965"/>
+<area shape="poly" id="edge44_Node000043_Node000045" title=" " alt="" coords="655,1901,765,1923,764,1928,654,1906"/>
 </map>

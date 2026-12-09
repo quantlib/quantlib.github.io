@@ -1,11 +1,11 @@
 <map id="iless.hpp" name="iless.hpp">
-<area shape="rect" id="Node000001" title="is_less comparison functors and less predicates" alt="" coords="332,5,412,33"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,171,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="334,31,178,79,177,74,329,33"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="195,81,360,126"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="359,33,315,73,313,68,354,35"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="384,81,549,126"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="388,31,433,71,427,70,386,36"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="574,90,658,117"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="413,30,562,78,571,84,566,83,560,84,412,35"/>
+<area shape="rect" id="Node000001" title="is_less comparison functors and less predicates" alt="" coords="334,5,414,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,172,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="334,33,171,78,170,72,333,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="196,79,363,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="362,33,315,72,311,68,358,29"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="387,79,553,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="390,29,438,68,435,72,386,33"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="578,86,663,111"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="413,28,567,76,576,79,574,84,565,81,411,33"/>
 </map>

@@ -1,21 +1,21 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,247,132,274"/>
-<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_barrier_option.html" title=" " alt="" coords="196,5,407,33"/>
-<area shape="poly" id="edge74_Node000000_Node000001" title=" " alt="" coords="74,231,86,189,107,138,137,87,156,64,178,44,202,31,199,36,181,48,160,67,141,90,112,140,91,191,79,233"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_cliquet_option.html" title=" " alt="" coords="195,57,408,85"/>
-<area shape="poly" id="edge75_Node000000_Node000002" title=" " alt="" coords="78,231,93,199,115,162,143,125,178,94,202,84,198,88,181,99,147,129,120,165,98,201,83,233"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_continuous_averaging_asian_option.html" title=" " alt="" coords="203,109,400,154"/>
-<area shape="poly" id="edge76_Node000000_Node000003" title=" " alt="" coords="91,234,130,197,178,164,208,152,204,156,181,168,133,201,95,237"/>
-<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_discrete_averaging_asian_option.html" title=" " alt="" coords="180,178,423,223"/>
-<area shape="poly" id="edge77_Node000000_Node000004" title=" " alt="" coords="138,240,214,222,210,225,141,245"/>
-<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_european_option.html" title=" " alt="" coords="187,247,416,274"/>
-<area shape="poly" id="edge78_Node000000_Node000005" title=" " alt="" coords="146,258,189,259,184,262,148,263"/>
-<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_forward_vanilla_option.html" title=" " alt="" coords="191,298,412,343"/>
-<area shape="poly" id="edge79_Node000000_Node000006" title=" " alt="" coords="139,276,214,296,210,299,140,281"/>
-<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_quanto_forward_vanilla_option.html" title=" " alt="" coords="190,368,413,412"/>
-<area shape="poly" id="edge80_Node000000_Node000007" title=" " alt="" coords="93,283,133,320,181,353,208,366,203,368,178,357,130,324,93,288"/>
-<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_quanto_vanilla_option.html" title=" " alt="" coords="194,437,409,482"/>
-<area shape="poly" id="edge81_Node000000_Node000008" title=" " alt="" coords="82,286,121,356,148,392,181,422,202,436,197,436,178,427,144,395,116,359,81,291"/>
-<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_vanilla_option.html" title=" " alt="" coords="196,505,407,533"/>
-<area shape="poly" id="edge82_Node000000_Node000009" title=" " alt="" coords="75,287,89,334,109,390,139,445,159,470,181,492,200,505,195,505,178,496,155,474,135,448,104,392,84,336,74,292"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,233,132,259"/>
+<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_barrier_option.html" title=" " alt="" coords="196,5,408,31"/>
+<area shape="poly" id="edge74_Node000000_Node000001" title=" " alt="" coords="74,219,87,179,108,130,138,81,157,59,178,40,198,29,201,33,182,44,160,63,142,84,112,132,92,181,79,221"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_cliquet_option.html" title=" " alt="" coords="195,55,409,80"/>
+<area shape="poly" id="edge75_Node000000_Node000002" title=" " alt="" coords="78,220,116,154,144,119,179,90,205,78,207,82,181,95,148,123,120,157,83,222"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_continuous_averaging_asian_option.html" title=" " alt="" coords="203,105,401,145"/>
+<area shape="poly" id="edge76_Node000000_Node000003" title=" " alt="" coords="90,221,129,187,179,154,207,142,209,147,181,159,133,191,94,225"/>
+<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_discrete_averaging_asian_option.html" title=" " alt="" coords="180,169,424,209"/>
+<area shape="poly" id="edge77_Node000000_Node000004" title=" " alt="" coords="134,227,220,206,221,211,135,233"/>
+<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_european_option.html" title=" " alt="" coords="187,233,417,259"/>
+<area shape="poly" id="edge78_Node000000_Node000005" title=" " alt="" coords="146,243,187,243,187,249,146,249"/>
+<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_forward_vanilla_option.html" title=" " alt="" coords="191,283,413,323"/>
+<area shape="poly" id="edge79_Node000000_Node000006" title=" " alt="" coords="135,259,221,281,220,286,134,265"/>
+<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_quanto_forward_vanilla_option.html" title=" " alt="" coords="190,347,414,387"/>
+<area shape="poly" id="edge80_Node000000_Node000007" title=" " alt="" coords="94,267,133,301,181,333,209,345,207,350,179,338,129,305,90,271"/>
+<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_quanto_vanilla_option.html" title=" " alt="" coords="194,411,410,451"/>
+<area shape="poly" id="edge81_Node000000_Node000008" title=" " alt="" coords="84,270,121,334,149,368,182,397,203,409,200,413,178,402,145,372,117,337,79,272"/>
+<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_vanilla_option.html" title=" " alt="" coords="196,476,408,501"/>
+<area shape="poly" id="edge82_Node000000_Node000009" title=" " alt="" coords="78,271,90,313,110,365,140,418,160,441,182,461,203,474,200,478,178,465,156,445,136,421,105,368,85,315,73,273"/>
 </map>

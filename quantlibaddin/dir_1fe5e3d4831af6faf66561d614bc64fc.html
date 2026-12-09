@@ -74,9 +74,9 @@ Directory dependency graph for Docs:</div>
 <div class="dyncontent">
 <div class="center"><img src="dir_1fe5e3d4831af6faf66561d614bc64fc_dep.png" border="0" usemap="#adir__1fe5e3d4831af6faf66561d614bc64fc__dep" loading="lazy" alt="Docs"/></div>
 <map name="adir__1fe5e3d4831af6faf66561d614bc64fc__dep" id="adir__1fe5e3d4831af6faf66561d614bc64fc__dep">
-<area shape="rect" href="dir_a1ad1689f9ebe74ff1d1def4960bc2ae.html" title="pages" alt="" coords="115,65,176,93"/>
-<area shape="rect" href="dir_1fe5e3d4831af6faf66561d614bc64fc.html" alt="" coords="27,54,187,103"/>
-<area shape="rect" href="dir_2e357e05c460f148880f7b0682c9d15e.html" title="ObjectHandler" alt="" coords="16,16,197,114"/>
+<area shape="rect" href="dir_a1ad1689f9ebe74ff1d1def4960bc2ae.html" title="pages" alt="" coords="37,63,99,88"/>
+<area shape="rect" href="dir_1fe5e3d4831af6faf66561d614bc64fc.html" alt="" coords="27,52,189,99"/>
+<area shape="rect" href="dir_2e357e05c460f148880f7b0682c9d15e.html" title="ObjectHandler" alt="" coords="16,16,200,109"/>
 </map>
 </div>
 <table class="memberdecls">
@@ -85,8 +85,12 @@ Directories</h2></td></tr>
 <tr class="memitem:pages" id="r_pages"><td class="memItemLeft" align="right" valign="top"><span class="iconfolder"><div class="folder-icon"></div></span>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="dir_a1ad1689f9ebe74ff1d1def4960bc2ae.html">pages</a></td></tr>
 </table>
 </div><!-- contents -->
-<!-- HTML footer for doxygen 1.8.7-->
+<!-- HTML footer for doxygen 1.15 (pinned in .github/workflows/build-docs.yml).
+     Doxygen 1.15 opens <div id="doc-content"> after the header, so the first
+     </div> below closes it.  Doxygen 1.9.8 does not open that div: with 1.9.8,
+     remove that line or the page layout breaks. -->
 <!-- start footer part -->
+</div><!-- doc-content -->
             </div>
             <div class='clearfix'></div>
 <div id="footer">reposit logo <a href="http://www.reposit.be">copyright &#169; 2015 reposit Ltd Dublin</a><br>all other content <a href="license.html">copyright &#169; 2004-2026 The QuantLib Group</a></div>

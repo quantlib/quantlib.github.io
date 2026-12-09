@@ -139,7 +139,7 @@ $(function() { codefold.init(); });
 2.1 How do I compile and/or install QuantLibAddin/QuantLibXL?</h2>
 <ul>
 <li>If you want an installer delivering a compiled QuantLibXL Addin and documentation for use with Microsoft Excel, visit <a href="http://www.quantlibxl.org">www.quantlibxl.org</a>. </li>
-<li>If you want to compile QuantLibAddin/QuantLibXL from source code for Excel or other platforms, visit <a href="http://www.quantlibaddin.org/tutorials.html">http://www.quantlibaddin.org/tutorials.html</a>.</li>
+<li>If you want to compile QuantLibAddin/QuantLibXL from source code for Excel or other platforms, visit <a href="https://www.quantlib.org/quantlibaddin/tutorials.html">https://www.quantlib.org/quantlibaddin/tutorials.html</a>.</li>
 </ul>
 <h1 class="doxsection"><a class="anchor" id="faq_sec_compilation"></a>
 3. Compilation</h1>
@@ -152,7 +152,7 @@ $(function() { codefold.init(); });
 4. Usage</h1>
 <h2 class="doxsection"><a class="anchor" id="faq_item_start"></a>
 4.1 How do I start QuantLibXL?</h2>
-<p>See <a href="http://www.quantlibxl.org/installation.html">http://www.quantlibxl.org/installation.html</a>.</p>
+<p>See <a href="https://www.quantlib.org/quantlibxl/installation.html">https://www.quantlib.org/quantlibxl/installation.html</a>.</p>
 <h2 class="doxsection"><a class="anchor" id="faq_item_vba"></a>
 4.2 How do I call QuantLibXL functions from Excel VBA?</h2>
 <p>QuantLibXL can be invoked from VBA using Application.Run(). For example, below is a subroutine which calculates the price of an option. This code mimics the behavior of example spreadsheet <span class="tt">QuantLibXL\Workbooks\StandaloneExamples\Options.xls</span>.</p>
@@ -276,8 +276,12 @@ F5 - run until the next breakpoint or until completion<br  />
 <p>etc. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- HTML footer for doxygen 1.8.7-->
+<!-- HTML footer for doxygen 1.15 (pinned in .github/workflows/build-docs.yml).
+     Doxygen 1.15 opens <div id="doc-content"> after the header, so the first
+     </div> below closes it.  Doxygen 1.9.8 does not open that div: with 1.9.8,
+     remove that line or the page layout breaks. -->
 <!-- start footer part -->
+</div><!-- doc-content -->
             </div>
             <div class='clearfix'></div>
 <div id="footer">reposit logo <a href="http://www.reposit.be">copyright &#169; 2015 reposit Ltd Dublin</a><br>all other content <a href="license.html">copyright &#169; 2004-2026 The QuantLib Group</a></div>

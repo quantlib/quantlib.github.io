@@ -1,29 +1,29 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,430,144,458"/>
-<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_base_correlation_loss_model.html" title=" " alt="" coords="204,5,432,50"/>
-<area shape="poly" id="edge21_Node000000_Node000001" title=" " alt="" coords="73,414,78,343,94,248,109,197,129,148,156,101,190,60,209,48,206,53,194,64,160,104,134,150,114,199,99,249,83,343,78,415"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_gaussian_binomial_loss_model.html" title=" " alt="" coords="197,75,440,119"/>
-<area shape="poly" id="edge22_Node000000_Node000002" title=" " alt="" coords="75,414,84,354,103,278,118,238,137,198,161,162,190,130,209,118,206,122,193,134,165,165,142,201,123,240,108,280,89,355,81,415"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_gaussian_l_h_p_loss_model.html" title=" " alt="" coords="199,144,438,189"/>
-<area shape="poly" id="edge23_Node000000_Node000003" title=" " alt="" coords="79,415,91,368,113,309,145,250,166,223,190,199,211,187,208,191,193,203,170,226,150,253,118,312,96,369,84,416"/>
-<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_gaussian_random_default_l_m.html" title=" " alt="" coords="199,213,438,258"/>
-<area shape="poly" id="edge24_Node000000_Node000004" title=" " alt="" coords="85,415,101,380,124,341,154,302,190,268,213,256,210,261,193,272,158,305,128,344,106,383,90,416"/>
-<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_gaussian_random_loss_l_m.html" title=" " alt="" coords="199,283,438,327"/>
-<area shape="poly" id="edge25_Node000000_Node000005" title=" " alt="" coords="96,417,137,376,190,337,219,326,216,330,193,342,141,380,100,419"/>
-<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_i_h_gauss_pool_loss_model.html" title=" " alt="" coords="215,352,422,397"/>
-<area shape="poly" id="edge26_Node000000_Node000006" title=" " alt="" coords="136,423,191,406,235,395,231,399,192,412,139,427"/>
-<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_i_h_student_pool_loss_model.html" title=" " alt="" coords="224,421,412,466"/>
-<area shape="poly" id="edge27_Node000000_Node000007" title=" " alt="" coords="158,441,226,442,222,445,160,446"/>
-<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_recursive_gauss_loss_model.html" title=" " alt="" coords="224,491,412,535"/>
-<area shape="poly" id="edge28_Node000000_Node000008" title=" " alt="" coords="136,460,192,476,235,489,231,491,191,481,138,465"/>
-<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_saddle_point_loss_model.html" title=" " alt="" coords="218,560,419,605"/>
-<area shape="poly" id="edge29_Node000000_Node000009" title=" " alt="" coords="97,467,141,508,193,545,220,559,215,560,190,550,137,512,98,472"/>
-<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_t_binomial_loss_model.html" title=" " alt="" coords="223,629,414,674"/>
-<area shape="poly" id="edge30_Node000000_Node000010" title=" " alt="" coords="87,469,106,504,128,543,158,582,193,615,225,633,220,634,190,619,154,586,124,546,101,507,87,475"/>
-<area shape="rect" id="Node000011" href="$class_quant_lib_addin_1_1_t_random_default_l_m.html" title=" " alt="" coords="192,698,445,726"/>
-<area shape="poly" id="edge31_Node000000_Node000011" title=" " alt="" coords="81,470,96,520,117,577,149,636,169,662,193,684,213,697,207,698,190,688,165,665,144,639,112,580,90,521,81,476"/>
-<area shape="rect" id="Node000012" href="$class_quant_lib_addin_1_1_t_random_loss_l_m.html" title=" " alt="" coords="201,750,436,778"/>
-<area shape="poly" id="edge32_Node000000_Node000012" title=" " alt="" coords="79,470,90,529,109,600,124,638,143,673,166,706,193,735,213,749,208,749,190,739,161,710,138,676,119,640,104,602,85,530,78,476"/>
-<area shape="rect" id="Node000013" href="$class_quant_lib_addin_1_1_t_saddle_point_loss_model.html" title=" " alt="" coords="214,801,423,846"/>
-<area shape="poly" id="edge33_Node000000_Node000013" title=" " alt="" coords="77,470,86,538,104,622,118,667,138,711,163,752,193,787,216,804,211,804,190,791,158,755,133,713,113,669,99,624,81,538,77,476"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,397,144,422"/>
+<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_base_correlation_loss_model.html" title=" " alt="" coords="205,5,434,45"/>
+<area shape="poly" id="edge21_Node000000_Node000001" title=" " alt="" coords="74,383,80,317,97,229,111,182,131,136,157,93,190,55,206,44,209,48,194,59,162,96,136,138,116,183,102,230,85,317,79,383"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_gaussian_binomial_loss_model.html" title=" " alt="" coords="198,69,441,109"/>
+<area shape="poly" id="edge22_Node000000_Node000002" title=" " alt="" coords="76,382,86,327,105,256,120,219,139,182,162,149,190,119,208,107,211,112,194,123,166,152,144,185,125,221,110,258,91,328,81,383"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_gaussian_l_h_p_loss_model.html" title=" " alt="" coords="200,133,439,173"/>
+<area shape="poly" id="edge23_Node000000_Node000003" title=" " alt="" coords="80,382,93,339,115,285,147,230,167,205,190,183,210,171,212,176,194,187,171,209,151,233,120,287,98,340,85,384"/>
+<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_gaussian_random_default_l_m.html" title=" " alt="" coords="200,197,439,237"/>
+<area shape="poly" id="edge24_Node000000_Node000004" title=" " alt="" coords="85,383,125,315,155,278,190,247,212,235,215,240,194,252,159,282,129,318,90,385"/>
+<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_gaussian_random_loss_l_m.html" title=" " alt="" coords="200,261,439,301"/>
+<area shape="poly" id="edge25_Node000000_Node000005" title=" " alt="" coords="95,385,137,347,191,311,220,299,222,304,193,316,140,351,99,389"/>
+<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_i_h_gauss_pool_loss_model.html" title=" " alt="" coords="216,325,423,365"/>
+<area shape="poly" id="edge26_Node000000_Node000006" title=" " alt="" coords="133,390,191,375,237,363,239,368,193,380,135,396"/>
+<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_i_h_student_pool_loss_model.html" title=" " alt="" coords="225,389,414,429"/>
+<area shape="poly" id="edge27_Node000000_Node000007" title=" " alt="" coords="158,407,224,407,224,412,158,412"/>
+<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_recursive_gauss_loss_model.html" title=" " alt="" coords="225,453,414,493"/>
+<area shape="poly" id="edge28_Node000000_Node000008" title=" " alt="" coords="135,423,193,439,239,451,237,456,191,444,133,428"/>
+<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_saddle_point_loss_model.html" title=" " alt="" coords="218,517,421,557"/>
+<area shape="poly" id="edge29_Node000000_Node000009" title=" " alt="" coords="99,430,140,468,193,503,222,515,220,520,191,508,137,472,95,434"/>
+<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_t_binomial_loss_model.html" title=" " alt="" coords="224,581,415,621"/>
+<area shape="poly" id="edge30_Node000000_Node000010" title=" " alt="" coords="90,433,129,501,159,537,193,567,225,583,223,588,191,572,155,541,125,504,85,436"/>
+<area shape="rect" id="Node000011" href="$class_quant_lib_addin_1_1_t_random_default_l_m.html" title=" " alt="" coords="192,646,447,671"/>
+<area shape="poly" id="edge31_Node000000_Node000011" title=" " alt="" coords="84,435,97,479,119,533,151,587,171,611,194,631,216,644,213,648,190,635,167,614,146,590,114,535,92,481,79,437"/>
+<area shape="rect" id="Node000012" href="$class_quant_lib_addin_1_1_t_random_loss_l_m.html" title=" " alt="" coords="202,695,437,721"/>
+<area shape="poly" id="edge32_Node000000_Node000012" title=" " alt="" coords="82,435,92,488,111,555,126,590,144,623,167,654,194,681,214,693,211,698,190,685,163,658,140,626,121,592,106,557,86,489,76,436"/>
+<area shape="rect" id="Node000013" href="$class_quant_lib_addin_1_1_t_saddle_point_loss_model.html" title=" " alt="" coords="214,745,425,785"/>
+<area shape="poly" id="edge33_Node000000_Node000013" title=" " alt="" coords="80,435,88,496,106,576,121,618,140,659,164,697,194,730,215,745,212,749,190,734,160,700,135,661,116,620,101,577,82,497,75,436"/>
 </map>

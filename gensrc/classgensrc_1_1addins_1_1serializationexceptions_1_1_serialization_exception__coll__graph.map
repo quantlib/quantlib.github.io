@@ -1,7 +1,7 @@
 <map id="gensrc.addins.serializationexceptions.SerializationException" name="gensrc.addins.serializationexceptions.SerializationException">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,174,276,218"/>
-<area shape="rect" id="Node000002" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="31,81,250,126"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,139,143,175,138,172,139,143"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="98,5,183,33"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="142,46,143,81,138,80,139,51"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,167,276,207"/>
+<area shape="rect" id="Node000002" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="31,79,250,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,133,143,166,138,166,138,133"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="97,5,184,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="143,44,143,79,138,79,138,44"/>
 </map>

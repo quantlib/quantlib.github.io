@@ -1,7 +1,7 @@
 <map id="pricingengines.hpp" name="pricingengines.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="85,5,229,33"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,81,157,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,33,107,72,104,68,141,35"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="181,81,288,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,31,212,70,207,70,170,36"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="85,5,230,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,157,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,33,106,71,102,67,143,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="181,79,288,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,29,214,67,210,71,168,33"/>
 </map>

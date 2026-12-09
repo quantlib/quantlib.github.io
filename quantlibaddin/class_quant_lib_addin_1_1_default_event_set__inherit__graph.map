@@ -1,5 +1,5 @@
 <map id="QuantLibAddin::DefaultEventSet" name="QuantLibAddin::DefaultEventSet">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,98,236,126"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="9,5,232,50"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,64,123,99,118,96,119,68"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,93,236,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="9,5,233,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,59,123,93,118,93,118,59"/>
 </map>

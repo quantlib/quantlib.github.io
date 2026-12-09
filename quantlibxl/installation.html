@@ -66,8 +66,8 @@ $(function() { codefold.init(); });
 Usage</h1>
 <p>To use QuantLibXL: </p><ul>
 <li>Start Excel </li>
-<li>Load the addin. Two XLLs are provided, one 32-bit and one 64-bit, please open the one that is appropriate for your version of Excel: <pre class="fragment">Addins\Win32\QuantLibXL-vc142-mt-s-1_42_1.xll
-Addins\x64\QuantLibXL-vc142-x64-mt-s-1_42_1.xll
+<li>Load the addin. Two XLLs are provided, one 32-bit and one 64-bit, please open the one that is appropriate for your version of Excel: <pre class="fragment">Addins\Win32\QuantLibXL-v145-mt-s-1_42_1.xll
+Addins\x64\QuantLibXL-v145-x64-mt-s-1_42_1.xll
 </pre> </li>
 <li>Load the example workbooks: <pre class="fragment">Examples\YieldCurveBootstrapping.xlsx
 Examples\InterestRateDerivatives.xlsx
@@ -77,8 +77,12 @@ Examples\InterestRateDerivatives.xlsx
 </ul>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
-<!-- HTML footer for doxygen 1.8.7-->
+<!-- HTML footer for doxygen 1.15 (pinned in .github/workflows/build-docs.yml).
+     Doxygen 1.15 opens <div id="doc-content"> after the header, so the first
+     </div> below closes it.  Doxygen 1.9.8 does not open that div: with 1.9.8,
+     remove that line or the page layout breaks. -->
 <!-- start footer part -->
+</div><!-- doc-content -->
             </div>
             <div class='clearfix'></div>
 <div id="footer">reposit logo <a href="http://www.reposit.be">copyright &#169; 2015 reposit Ltd Dublin</a><br>all other content <a href="license.html">copyright &#169; 2004-2026 The QuantLib Group</a></div>

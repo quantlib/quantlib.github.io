@@ -1,21 +1,21 @@
 <map id="conundrumpricer.hpp" name="conundrumpricer.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="540,5,699,33"/>
-<area shape="rect" id="Node000002" href="$couponvectors_8hpp.html" title=" " alt="" coords="421,81,589,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="602,32,539,75,537,70,597,35"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="613,81,856,109"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="641,31,704,73,699,72,640,36"/>
-<area shape="rect" id="Node000003" href="$leg_8hpp.html" title=" " alt="" coords="261,157,354,184"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="472,108,358,153,356,148,467,110"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="379,157,631,184"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="507,107,507,143,503,139,503,111"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="656,157,858,184"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="550,107,700,152,695,152,550,112"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,232,157,260"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="269,187,137,230,135,225,265,183"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="181,232,282,260"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="297,184,257,224,254,219,292,186"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="307,232,460,260"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="322,182,362,222,357,221,320,187"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="485,232,682,260"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="355,182,523,228,517,228,354,187"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="543,5,702,31"/>
+<area shape="rect" id="Node000002" href="$couponvectors_8hpp.html" title=" " alt="" coords="423,79,593,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="606,33,540,74,537,69,603,28"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="617,79,860,104"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="643,28,709,69,707,74,640,33"/>
+<area shape="rect" id="Node000003" href="$leg_8hpp.html" title=" " alt="" coords="262,152,357,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="477,107,356,150,354,145,475,102"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="381,152,635,177"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="511,104,511,138,505,138,505,104"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="659,152,861,177"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="549,101,707,146,705,151,548,107"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,225,157,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="273,180,132,224,131,219,272,175"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="182,225,285,251"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="299,179,258,218,254,214,295,175"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="309,225,464,251"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="324,175,366,214,362,218,320,179"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="489,225,687,251"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="355,175,530,219,529,224,353,180"/>
 </map>

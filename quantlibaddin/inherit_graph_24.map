@@ -1,31 +1,31 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,241,170,269"/>
-<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_handle.html" title=" " alt="" coords="253,117,424,145"/>
-<area shape="poly" id="edge60_Node000000_Node000001" title=" " alt="" coords="130,232,309,143,307,148,133,236"/>
-<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_random_sequence_generator.html" title=" " alt="" coords="218,262,459,306"/>
-<area shape="poly" id="edge63_Node000000_Node000004" title=" " alt="" coords="184,264,220,269,215,271,186,269"/>
-<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_relinkable_handle.html" title=" " alt="" coords="527,14,719,58"/>
-<area shape="poly" id="edge61_Node000001_Node000002" title=" " alt="" coords="391,109,506,68,546,58,542,61,508,73,394,113"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_relinkable_handle_impl.html" title=" " alt="" coords="820,5,1013,67"/>
-<area shape="poly" id="edge62_Node000002_Node000003" title=" " alt="" coords="734,34,822,35,817,37,736,39"/>
-<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="508,83,738,144"/>
-<area shape="poly" id="edge64_Node000004_Node000005" title=" " alt="" coords="374,249,434,201,506,154,532,143,528,146,508,158,437,205,377,254"/>
-<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="508,168,738,230"/>
-<area shape="poly" id="edge66_Node000004_Node000007" title=" " alt="" coords="429,254,521,229,516,231,431,259"/>
-<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="508,253,738,315"/>
-<area shape="poly" id="edge68_Node000004_Node000009" title=" " alt="" coords="474,282,510,283,505,285,475,287"/>
-<area shape="rect" id="Node000011" href="$class_quant_lib_addin_1_1_pseudo_random_sequence_generator.html" title=" " alt="" coords="507,339,739,400"/>
-<area shape="poly" id="edge70_Node000004_Node000011" title=" " alt="" coords="430,309,521,338,516,339,430,314"/>
-<area shape="rect" id="Node000013" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="508,424,738,469"/>
-<area shape="poly" id="edge72_Node000004_Node000013" title=" " alt="" coords="375,314,435,363,508,410,537,424,531,424,506,415,432,368,374,319"/>
-<area shape="rect" id="Node000014" href="$class_quant_lib_addin_1_1_pseudo_random_sequence_generator.html" title=" " alt="" coords="510,494,736,538"/>
-<area shape="poly" id="edge73_Node000004_Node000014" title=" " alt="" coords="361,317,388,356,422,399,462,442,508,479,531,494,526,493,506,484,459,446,418,403,384,359,360,322"/>
-<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_faure_rsg.html" title=" " alt="" coords="825,100,1008,127"/>
-<area shape="poly" id="edge65_Node000005_Node000006" title=" " alt="" coords="753,111,827,113,822,114,755,116"/>
-<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_halton_rsg.html" title=" " alt="" coords="821,185,1012,213"/>
-<area shape="poly" id="edge67_Node000007_Node000008" title=" " alt="" coords="754,196,823,198,818,199,755,201"/>
-<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_sobol_rsg.html" title=" " alt="" coords="824,270,1009,298"/>
-<area shape="poly" id="edge69_Node000009_Node000010" title=" " alt="" coords="754,282,826,284,821,285,755,287"/>
-<area shape="rect" id="Node000012" href="$class_quant_lib_addin_1_1_mersenne_twister_rsg.html" title=" " alt="" coords="787,356,1046,383"/>
-<area shape="poly" id="edge71_Node000011_Node000012" title=" " alt="" coords="755,367,790,369,784,370,755,372"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,221,171,247"/>
+<area shape="rect" id="Node000001" href="$class_quant_lib_addin_1_1_handle.html" title=" " alt="" coords="255,107,425,132"/>
+<area shape="poly" id="edge60_Node000000_Node000001" title=" " alt="" coords="129,213,310,130,312,135,131,218"/>
+<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_random_sequence_generator.html" title=" " alt="" coords="219,242,461,282"/>
+<area shape="poly" id="edge63_Node000000_Node000004" title=" " alt="" coords="185,242,219,246,218,251,184,247"/>
+<area shape="rect" id="Node000002" href="$class_quant_lib_addin_1_1_relinkable_handle.html" title=" " alt="" coords="529,13,723,53"/>
+<area shape="poly" id="edge61_Node000001_Node000002" title=" " alt="" coords="391,100,509,62,550,50,551,55,510,67,393,105"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_relinkable_handle_impl.html" title=" " alt="" coords="823,5,1017,60"/>
+<area shape="poly" id="edge62_Node000002_Node000003" title=" " alt="" coords="736,30,823,30,823,35,736,35"/>
+<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="511,77,741,132"/>
+<area shape="poly" id="edge64_Node000004_Node000005" title=" " alt="" coords="374,231,435,186,508,141,533,130,535,135,511,146,438,190,377,235"/>
+<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="511,156,741,211"/>
+<area shape="poly" id="edge66_Node000004_Node000007" title=" " alt="" coords="426,236,525,208,527,213,427,241"/>
+<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="511,235,741,289"/>
+<area shape="poly" id="edge68_Node000004_Node000009" title=" " alt="" coords="475,259,511,259,511,265,475,265"/>
+<area shape="rect" id="Node000011" href="$class_quant_lib_addin_1_1_pseudo_random_sequence_generator.html" title=" " alt="" coords="509,313,743,368"/>
+<area shape="poly" id="edge70_Node000004_Node000011" title=" " alt="" coords="427,283,527,311,525,316,426,288"/>
+<area shape="rect" id="Node000013" href="$class_quant_lib_addin_1_1_low_discrepancy_sequence_generator.html" title=" " alt="" coords="511,393,741,433"/>
+<area shape="poly" id="edge72_Node000004_Node000013" title=" " alt="" coords="376,289,437,335,511,378,540,390,538,395,508,383,434,339,373,293"/>
+<area shape="rect" id="Node000014" href="$class_quant_lib_addin_1_1_pseudo_random_sequence_generator.html" title=" " alt="" coords="513,457,739,497"/>
+<area shape="poly" id="edge73_Node000004_Node000014" title=" " alt="" coords="364,292,424,368,465,408,511,442,534,454,532,459,508,447,461,412,420,372,360,295"/>
+<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_faure_rsg.html" title=" " alt="" coords="828,92,1012,117"/>
+<area shape="poly" id="edge65_Node000005_Node000006" title=" " alt="" coords="755,102,828,102,828,107,755,107"/>
+<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_halton_rsg.html" title=" " alt="" coords="824,171,1016,196"/>
+<area shape="poly" id="edge67_Node000007_Node000008" title=" " alt="" coords="755,181,824,181,824,186,755,186"/>
+<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_sobol_rsg.html" title=" " alt="" coords="827,249,1013,275"/>
+<area shape="poly" id="edge69_Node000009_Node000010" title=" " alt="" coords="755,259,827,259,827,265,755,265"/>
+<area shape="rect" id="Node000012" href="$class_quant_lib_addin_1_1_mersenne_twister_rsg.html" title=" " alt="" coords="791,328,1049,353"/>
+<area shape="poly" id="edge71_Node000011_Node000012" title=" " alt="" coords="756,338,790,338,790,343,756,343"/>
 </map>

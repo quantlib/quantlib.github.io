@@ -1,31 +1,31 @@
 <map id="serializationfactory.hpp" name="serializationfactory.hpp">
-<area shape="rect" id="Node000001" title="Class SerializationFactory &#45; A Singleton wrapping the boost::serialization interface." alt="" coords="401,5,574,33"/>
-<area shape="rect" id="Node000002" href="$objecthandler_8hpp_source.html" title=" " alt="" coords="503,232,640,260"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="511,42,549,93,566,123,579,156,583,177,583,198,577,233,573,230,578,197,578,177,574,157,562,126,545,96,510,48"/>
-<area shape="rect" id="Node000005" href="$objectwrapper_8hpp.html" title="Class ObjectWrapper &#45; Ensure that Object references are up to date." alt="" coords="364,81,505,109"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="471,44,446,82,442,79,467,48"/>
-<area shape="rect" id="Node000003" href="$objecthandlerxl_8hpp.html" title="includes for all functionality in ObjectHandler" alt="" coords="223,384,373,411"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="541,267,426,338,329,385,327,381,424,333,536,269"/>
-<area shape="rect" id="Node000004" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="260,459,337,487"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="300,425,300,460,296,457,296,429"/>
-<area shape="rect" id="Node000006" href="$objectwrapperxl_8hpp.html" title="Class ObjectWrapperXL &#45; Customization of the ObjectWrapper class for the Excel platform." alt="" coords="90,157,245,184"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="370,115,216,158,214,154,374,111"/>
-<area shape="rect" id="Node000009" href="$processor_8hpp.html" title="Class Processor &#45; Restore an Object&#39;s state after deserialization." alt="" coords="453,157,565,184"/>
-<area shape="poly" id="edge10_Node000005_Node000009" title=" " alt="" coords="459,117,498,156,493,156,458,123"/>
-<area shape="rect" id="Node000010" href="$repository_8hpp.html" title="Class Repository &#45; Maintain a store of Objects." alt="" coords="316,157,430,184"/>
-<area shape="poly" id="edge12_Node000005_Node000010" title=" " alt="" coords="416,119,386,158,382,154,412,123"/>
-<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="78,191,48,203,22,218,13,227,9,236,9,247,14,259,33,284,56,306,110,341,168,365,225,383,220,384,167,370,108,345,53,310,29,287,9,261,4,248,4,235,9,224,18,214,45,198,82,187"/>
-<area shape="rect" id="Node000007" href="$callingrange_8hpp.html" title="Class CallingRange &#45; Processing for the host cell of an Object." alt="" coords="24,232,154,260"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="141,198,105,234,101,230,144,193"/>
-<area shape="rect" id="Node000008" href="$repositoryxl_8hpp.html" title="Class RepositoryXL &#45; Excel&#45;specific enhancements to the Repository class." alt="" coords="177,232,305,260"/>
-<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="192,193,231,231,225,232,191,198"/>
-<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="253,272,296,383,291,383,250,277"/>
-<area shape="poly" id="edge11_Node000009_Node000002" title=" " alt="" coords="531,194,563,232,558,232,529,199"/>
-<area shape="poly" id="edge16_Node000010_Node000002" title=" " alt="" coords="423,187,539,231,533,232,423,193"/>
-<area shape="poly" id="edge17_Node000010_Node000008" title=" " alt="" coords="334,194,266,234,263,230,338,191"/>
-<area shape="rect" id="Node000011" href="$getobjectvector_8hpp.html" title="Helper functions to facilitate retrieval of Object lists." alt="" coords="328,232,479,260"/>
-<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="385,196,401,232,396,231,383,202"/>
-<area shape="rect" id="Node000012" href="$all_8hpp.html" title="includes for all Excel conversion functions" alt="" coords="347,308,412,336"/>
-<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="396,273,386,309,382,306,393,277"/>
-<area shape="poly" id="edge15_Node000012_Node000003" title=" " alt="" coords="356,345,314,385,311,381,352,347"/>
+<area shape="rect" id="Node000001" title="Class SerializationFactory &#45; A Singleton wrapping the boost::serialization interface." alt="" coords="404,5,579,31"/>
+<area shape="rect" id="Node000002" href="$objecthandler_8hpp_source.html" title=" " alt="" coords="506,225,645,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="514,39,552,88,570,118,584,151,587,171,587,192,582,225,576,224,582,191,582,172,578,153,565,121,548,91,510,42"/>
+<area shape="rect" id="Node000005" href="$objectwrapper_8hpp.html" title="Class ObjectWrapper &#45; Ensure that Object references are up to date." alt="" coords="366,79,508,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="476,43,448,80,444,77,472,40"/>
+<area shape="rect" id="Node000003" href="$objecthandlerxl_8hpp.html" title="includes for all functionality in ObjectHandler" alt="" coords="224,372,375,397"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="546,260,429,326,327,374,325,370,426,322,544,255"/>
+<area shape="rect" id="Node000004" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="260,445,339,471"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="302,411,302,445,297,445,297,411"/>
+<area shape="rect" id="Node000006" href="$objectwrapperxl_8hpp.html" title="Class ObjectWrapperXL &#45; Customization of the ObjectWrapper class for the Excel platform." alt="" coords="92,152,246,177"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="381,110,213,154,212,149,380,105"/>
+<area shape="rect" id="Node000009" href="$processor_8hpp.html" title="Class Processor &#45; Restore an Object&#39;s state after deserialization." alt="" coords="457,152,569,177"/>
+<area shape="poly" id="edge10_Node000005_Node000009" title=" " alt="" coords="461,111,502,150,499,154,457,115"/>
+<area shape="rect" id="Node000010" href="$repository_8hpp.html" title="Class Repository &#45; Maintain a store of Objects." alt="" coords="318,152,433,177"/>
+<area shape="poly" id="edge12_Node000005_Node000010" title=" " alt="" coords="420,116,388,154,384,150,416,113"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="85,183,50,194,23,209,14,218,9,227,9,237,14,249,33,274,57,296,111,331,170,354,226,369,225,375,169,360,109,335,53,300,29,278,9,252,4,238,4,226,10,214,20,205,48,189,84,178"/>
+<area shape="rect" id="Node000007" href="$callingrange_8hpp.html" title="Class CallingRange &#45; Processing for the host cell of an Object." alt="" coords="24,225,154,251"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="148,188,104,227,100,223,144,184"/>
+<area shape="rect" id="Node000008" href="$repositoryxl_8hpp.html" title="Class RepositoryXL &#45; Excel&#45;specific enhancements to the Repository class." alt="" coords="178,225,306,251"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="193,185,232,223,229,227,189,189"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="255,263,298,371,293,373,250,265"/>
+<area shape="poly" id="edge11_Node000009_Node000002" title=" " alt="" coords="534,186,567,223,563,227,530,189"/>
+<area shape="poly" id="edge16_Node000010_Node000002" title=" " alt="" coords="422,179,544,223,542,228,420,184"/>
+<area shape="poly" id="edge17_Node000010_Node000008" title=" " alt="" coords="344,186,265,227,263,223,341,181"/>
+<area shape="rect" id="Node000011" href="$getobjectvector_8hpp.html" title="Helper functions to facilitate retrieval of Object lists." alt="" coords="331,225,482,251"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="388,189,404,224,399,226,384,191"/>
+<area shape="rect" id="Node000012" href="$all_8hpp.html" title="includes for all Excel conversion functions" alt="" coords="349,299,416,324"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="401,265,389,299,384,298,396,263"/>
+<area shape="poly" id="edge15_Node000012_Node000003" title=" " alt="" coords="360,335,315,374,311,370,357,331"/>
 </map>

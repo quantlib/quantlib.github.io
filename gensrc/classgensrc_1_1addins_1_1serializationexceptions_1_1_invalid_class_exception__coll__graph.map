@@ -1,9 +1,9 @@
 <map id="gensrc.addins.serializationexceptions.InvalidClassException" name="gensrc.addins.serializationexceptions.InvalidClassException">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,266,276,311"/>
-<area shape="rect" id="Node000002" href="$classgensrc_1_1addins_1_1serializationexceptions_1_1_serialization_exception.html" title=" " alt="" coords="5,174,276,218"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,232,143,267,138,265,139,236"/>
-<area shape="rect" id="Node000003" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="31,81,250,126"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="142,139,143,174,138,173,139,144"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="98,5,183,33"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="141,46,143,81,138,80,140,51"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,255,276,295"/>
+<area shape="rect" id="Node000002" href="$classgensrc_1_1addins_1_1serializationexceptions_1_1_serialization_exception.html" title=" " alt="" coords="5,167,276,207"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,221,143,254,138,254,138,221"/>
+<area shape="rect" id="Node000003" href="$classgensrc_1_1exceptions_1_1exceptions_1_1_gensrc_exception.html" title=" " alt="" coords="31,79,250,119"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="143,133,143,166,138,166,138,133"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="97,5,184,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="143,44,143,79,138,79,138,44"/>
 </map>

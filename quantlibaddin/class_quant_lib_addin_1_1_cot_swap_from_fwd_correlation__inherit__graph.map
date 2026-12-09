@@ -1,5 +1,5 @@
 <map id="QuantLibAddin::CotSwapFromFwdCorrelation" name="QuantLibAddin::CotSwapFromFwdCorrelation">
-<area shape="rect" id="Node000001" title=" " alt="" coords="6,81,221,126"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,222,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,47,116,81,111,79,112,51"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="7,79,221,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,223,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,44,117,79,111,79,111,44"/>
 </map>

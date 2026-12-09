@@ -1,11 +1,11 @@
 <map id="smilesection.hpp" name="smilesection.hpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="49,5,182,33"/>
-<area shape="rect" id="Node000002" href="$qladdin_8hpp.html" title=" " alt="" coords="67,157,164,184"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="57,42,33,59,12,82,8,94,9,104,24,124,49,140,79,155,74,157,46,145,20,127,4,106,3,93,8,80,30,55,60,37"/>
-<area shape="rect" id="Node000003" href="$swaptionvolstructure_8hpp.html" title=" " alt="" coords="22,81,209,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="117,46,118,81,113,80,114,51"/>
-<area shape="rect" id="Node000004" href="$volatilities_8hpp.html" title=" " alt="" coords="232,81,351,109"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="161,37,263,79,258,82,161,42"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="117,123,118,157,113,155,114,126"/>
-<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="249,115,148,159,146,154,243,115"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="49,5,182,31"/>
+<area shape="rect" id="Node000002" href="$qladdin_8hpp.html" title=" " alt="" coords="66,152,165,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="64,38,35,55,12,80,8,91,10,101,25,121,50,137,80,149,77,154,48,142,21,125,5,103,3,91,8,77,31,51,61,34"/>
+<area shape="rect" id="Node000003" href="$swaptionvolstructure_8hpp.html" title=" " alt="" coords="22,79,209,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,44,118,79,113,79,113,44"/>
+<area shape="rect" id="Node000004" href="$volatilities_8hpp.html" title=" " alt="" coords="233,79,352,104"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="158,33,265,76,263,81,156,38"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="118,118,118,152,113,152,113,118"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="252,112,145,154,143,149,250,107"/>
 </map>

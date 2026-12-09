@@ -1,5 +1,5 @@
 <map id="QuantLibAddin::SaddlePointLossModel" name="QuantLibAddin::SaddlePointLossModel">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,207,126"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="37,5,175,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,47,108,81,104,79,104,51"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,208,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="37,5,176,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,44,109,79,104,79,104,44"/>
 </map>

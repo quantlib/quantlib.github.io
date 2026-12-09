@@ -1,14 +1,14 @@
 <map id="group.hpp" name="group.hpp">
-<area shape="rect" id="Node000001" title="class Group &#45; A collection of Objects" alt="" coords="96,5,182,33"/>
-<area shape="rect" id="Node000002" href="$getobjectvector_8hpp.html" title="Helper functions to facilitate retrieval of Object lists." alt="" coords="5,81,156,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,48,93,82,89,79,120,43"/>
-<area shape="rect" id="Node000006" href="$objecthandler_8hpp_source.html" title=" " alt="" coords="134,157,272,184"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="152,45,170,80,201,157,196,157,165,82,152,50"/>
-<area shape="rect" id="Node000003" href="$all_8hpp.html" title="includes for all Excel conversion functions" alt="" coords="45,157,110,184"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,122,81,157,76,156,79,127"/>
-<area shape="rect" id="Node000004" href="$objecthandlerxl_8hpp.html" title="includes for all functionality in ObjectHandler" alt="" coords="65,232,216,260"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,194,132,231,127,232,98,199"/>
-<area shape="rect" id="Node000005" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="102,308,179,336"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="142,274,143,309,138,306,139,278"/>
-<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="184,195,153,234,150,230,180,198"/>
+<area shape="rect" id="Node000001" title="class Group &#45; A collection of Objects" alt="" coords="93,5,180,31"/>
+<area shape="rect" id="Node000002" href="$getobjectvector_8hpp.html" title="Helper functions to facilitate retrieval of Object lists." alt="" coords="5,79,156,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,43,92,80,88,77,117,40"/>
+<area shape="rect" id="Node000006" href="$objecthandler_8hpp_source.html" title=" " alt="" coords="131,152,270,177"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="153,41,171,78,199,151,194,153,166,80,148,44"/>
+<area shape="rect" id="Node000003" href="$all_8hpp.html" title="includes for all Excel conversion functions" alt="" coords="41,152,107,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="81,118,78,152,72,152,76,118"/>
+<area shape="rect" id="Node000004" href="$objecthandlerxl_8hpp.html" title="includes for all functionality in ObjectHandler" alt="" coords="61,225,212,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="95,186,129,223,125,227,91,189"/>
+<area shape="rect" id="Node000005" href="$loop_8hpp.html" title="Support for Excel functions which loop on an input value." alt="" coords="97,299,176,324"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="139,264,139,299,134,299,134,264"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="183,189,149,227,145,223,179,186"/>
 </map>

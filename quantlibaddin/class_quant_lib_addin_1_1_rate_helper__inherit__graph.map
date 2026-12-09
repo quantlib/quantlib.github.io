@@ -1,31 +1,31 @@
 <map id="QuantLibAddin::RateHelper" name="QuantLibAddin::RateHelper">
-<area shape="rect" id="Node000001" title=" " alt="" coords="263,367,460,395"/>
-<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_bond_helper.html" title=" " alt="" coords="537,14,737,42"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="364,351,377,288,402,206,421,163,444,122,472,84,506,51,539,35,535,39,510,55,476,87,449,125,426,166,407,208,382,289,369,353"/>
-<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_const_notional_cross_currency_basis_swap_rate_helper.html" title=" " alt="" coords="508,65,766,110"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="368,351,386,301,414,239,454,175,478,146,506,120,529,109,525,112,510,124,482,149,458,178,419,241,391,303,373,353"/>
-<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_deposit_rate_helper.html" title=" " alt="" coords="535,135,739,179"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="374,351,395,315,425,271,462,227,507,189,537,176,533,179,509,194,466,231,429,274,400,318,379,355"/>
-<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_fra_rate_helper.html" title=" " alt="" coords="528,203,746,231"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="380,353,433,295,468,265,507,240,537,230,533,233,509,245,471,269,436,299,384,357"/>
-<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_futures_rate_helper.html" title=" " alt="" coords="536,255,738,299"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="401,357,451,333,507,309,546,299,541,301,509,314,453,338,404,362"/>
-<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_fx_swap_rate_helper.html" title=" " alt="" coords="534,324,740,369"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="474,364,536,358,532,360,476,369"/>
-<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_ibor_ibor_basis_swap_rate_helper.html" title=" " alt="" coords="532,393,742,438"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="475,393,535,402,530,403,476,398"/>
-<area shape="rect" id="Node000011" href="$class_quant_lib_addin_1_1_mt_m_cross_currency_basis_swap_rate_helper.html" title=" " alt="" coords="514,463,761,507"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="402,400,453,424,509,448,546,462,541,462,507,453,451,429,402,405"/>
-<area shape="rect" id="Node000012" href="$class_quant_lib_addin_1_1_o_i_s_rate_helper.html" title=" " alt="" coords="528,531,747,559"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="383,404,436,463,471,493,509,517,538,531,532,531,507,522,468,497,433,467,382,410"/>
-<area shape="rect" id="Node000013" href="$class_quant_lib_addin_1_1_overnight_ibor_basis_swap_rate_helper.html" title=" " alt="" coords="542,583,732,627"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="377,406,400,444,429,488,466,531,509,568,545,587,539,587,507,573,462,535,425,491,395,447,376,412"/>
-<area shape="rect" id="Node000014" href="$class_quant_lib_addin_1_1_overnight_index_future_rate_helper.html" title=" " alt="" coords="543,652,731,697"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="372,407,391,459,419,521,458,584,482,613,510,637,546,659,540,658,506,642,478,616,454,587,414,523,386,461,370,412"/>
-<area shape="rect" id="Node000015" href="$class_quant_lib_addin_1_1_swap_rate_helper.html" title=" " alt="" coords="521,720,753,748"/>
-<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="368,408,382,473,407,554,426,596,449,637,476,675,510,707,528,720,523,719,506,711,472,678,444,640,421,599,402,556,377,474,365,413"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,359,215,403"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,379,264,380,260,382,231,383"/>
-<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_fixed_rate_bond_helper.html" title=" " alt="" coords="814,5,1003,50"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="752,25,817,27,812,29,753,30"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="264,345,463,370"/>
+<area shape="rect" id="Node000003" href="$class_quant_lib_addin_1_1_bond_helper.html" title=" " alt="" coords="539,13,741,38"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="366,330,380,271,407,195,425,154,448,115,476,79,509,49,538,33,540,38,512,53,480,83,453,118,430,157,412,197,385,273,372,332"/>
+<area shape="rect" id="Node000005" href="$class_quant_lib_addin_1_1_const_notional_cross_currency_basis_swap_rate_helper.html" title=" " alt="" coords="511,63,769,103"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="370,330,388,283,417,224,457,164,482,136,509,113,530,100,532,105,512,117,485,140,461,167,422,227,393,285,375,332"/>
+<area shape="rect" id="Node000006" href="$class_quant_lib_addin_1_1_deposit_rate_helper.html" title=" " alt="" coords="537,127,743,167"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="376,331,397,297,427,255,465,213,509,178,536,164,538,169,512,182,469,217,432,258,402,300,380,334"/>
+<area shape="rect" id="Node000007" href="$class_quant_lib_addin_1_1_fra_rate_helper.html" title=" " alt="" coords="531,191,749,217"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="382,332,435,279,471,250,510,227,544,214,545,219,512,232,474,255,439,282,386,336"/>
+<area shape="rect" id="Node000008" href="$class_quant_lib_addin_1_1_futures_rate_helper.html" title=" " alt="" coords="539,241,741,281"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="401,336,452,313,510,291,550,279,551,284,512,296,454,318,404,341"/>
+<area shape="rect" id="Node000009" href="$class_quant_lib_addin_1_1_fx_swap_rate_helper.html" title=" " alt="" coords="537,305,743,345"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="476,342,536,335,537,340,477,347"/>
+<area shape="rect" id="Node000010" href="$class_quant_lib_addin_1_1_ibor_ibor_basis_swap_rate_helper.html" title=" " alt="" coords="535,369,745,409"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="477,368,535,374,534,380,476,373"/>
+<area shape="rect" id="Node000011" href="$class_quant_lib_addin_1_1_mt_m_cross_currency_basis_swap_rate_helper.html" title=" " alt="" coords="516,433,764,473"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="404,374,454,397,512,419,551,431,550,436,510,424,452,402,401,378"/>
+<area shape="rect" id="Node000012" href="$class_quant_lib_addin_1_1_o_i_s_rate_helper.html" title=" " alt="" coords="530,498,750,523"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="386,379,439,432,474,460,512,483,545,495,544,500,510,488,471,464,435,436,382,382"/>
+<area shape="rect" id="Node000013" href="$class_quant_lib_addin_1_1_overnight_ibor_basis_swap_rate_helper.html" title=" " alt="" coords="545,548,735,588"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="380,381,401,416,431,457,469,499,512,534,546,550,543,554,509,538,465,503,427,461,397,419,376,384"/>
+<area shape="rect" id="Node000014" href="$class_quant_lib_addin_1_1_overnight_index_future_rate_helper.html" title=" " alt="" coords="545,612,735,652"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="375,382,393,429,422,488,461,548,485,575,512,598,546,616,544,620,509,602,482,578,457,551,417,490,388,431,370,384"/>
+<area shape="rect" id="Node000015" href="$class_quant_lib_addin_1_1_swap_rate_helper.html" title=" " alt="" coords="523,677,757,702"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="372,383,385,442,412,518,430,558,453,596,480,632,512,662,533,674,530,679,509,666,476,635,448,599,425,560,407,520,380,443,366,384"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,337,216,377"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="230,355,264,355,264,360,230,360"/>
+<area shape="rect" id="Node000004" href="$class_quant_lib_addin_1_1_fixed_rate_bond_helper.html" title=" " alt="" coords="817,5,1007,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="754,23,817,23,817,28,754,28"/>
 </map>

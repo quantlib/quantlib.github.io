@@ -1,13 +1,13 @@
 <map id="gensrc.patterns.singleton.MetaSingleton" name="gensrc.patterns.singleton.MetaSingleton">
-<area shape="rect" id="Node000001" title=" " alt="" coords="104,75,294,119"/>
-<area shape="rect" id="Node000003" href="$classgensrc_1_1patterns_1_1singleton_1_1_singleton.html" title=" " alt="" coords="342,75,532,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="309,94,344,97,339,97,310,100"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,83,56,111"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,94,105,96,101,98,72,100"/>
-<area shape="rect" id="Node000004" href="$classgensrc_1_1configuration_1_1environment_1_1_environment.html" title=" " alt="" coords="580,5,825,50"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="540,68,612,51,617,50,541,73"/>
-<area shape="rect" id="Node000005" href="$classgensrc_1_1serialization_1_1factory_1_1_factory.html" title=" " alt="" coords="602,75,803,119"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="548,94,604,97,599,97,548,100"/>
-<area shape="rect" id="Node000006" href="$classgensrc_1_1utilities_1_1log_1_1_log.html" title=" " alt="" coords="618,143,787,171"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="545,121,581,129,633,143,627,142,580,134,545,126"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="104,69,295,109"/>
+<area shape="rect" id="Node000003" href="$classgensrc_1_1patterns_1_1singleton_1_1_singleton.html" title=" " alt="" coords="343,69,533,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="309,87,343,87,343,92,309,92"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,77,56,102"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,87,104,87,104,92,70,92"/>
+<area shape="rect" id="Node000004" href="$classgensrc_1_1configuration_1_1environment_1_1_environment.html" title=" " alt="" coords="581,5,827,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="534,63,620,43,621,48,536,69"/>
+<area shape="rect" id="Node000005" href="$classgensrc_1_1serialization_1_1factory_1_1_factory.html" title=" " alt="" coords="603,69,805,109"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="547,87,603,87,603,92,547,92"/>
+<area shape="rect" id="Node000006" href="$classgensrc_1_1utilities_1_1log_1_1_log.html" title=" " alt="" coords="619,134,789,159"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="541,110,582,119,641,131,640,137,581,124,540,115"/>
 </map>
